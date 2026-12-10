@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="61mm" height="91mm" viewBox="0 0 61 91" version="1.2" baseProfile="tiny">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#52616a"/>
+      <stop offset="0.25" stop-color="#b6c0c4"/>
+      <stop offset="0.65" stop-color="#65737a"/>
+      <stop offset="1" stop-color="#45535a"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20282e"/>
+      <stop offset="0.5" stop-color="#11181c"/>
+      <stop offset="1" stop-color="#293137"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5e6df"/>
+      <stop offset="1" stop-color="#c5c9c4"/>
+    </linearGradient>
+  </defs>
+  <g id="icon">
+    <path d="M30.5 0.65 C15.2 0.65 3.7 7.5 1.2 18.1 C0.25 22.2 0.35 68.3 1.5 73.8 C3.8 84.4 15.1 90.35 30.5 90.35 C45.9 90.35 57.2 84.4 59.5 73.8 C60.65 68.3 60.75 22.2 59.8 18.1 C57.3 7.5 45.8 0.65 30.5 0.65 Z" fill="url(#steel)" stroke="#354149" stroke-width="0.65"/>
+    <path d="M30.5 2.1 C27.6 2.1 25.7 4.1 25.7 6.7 C25.7 8.3 26.4 9.6 27.7 10.4 L27.7 13.6 L33.3 13.6 L33.3 10.4 C34.6 9.6 35.3 8.3 35.3 6.7 C35.3 4.1 33.4 2.1 30.5 2.1 Z" fill="#303a40" stroke="#d3dadd" stroke-width="0.65"/>
+    <ellipse cx="30.5" cy="6.4" rx="2.65" ry="3.15" fill="#74828a" stroke="#b8c2c6" stroke-width="0.4"/>
+    <ellipse cx="30.5" cy="83.4" rx="3.7" ry="3.9" fill="#74828a" stroke="#b8c2c6" stroke-width="0.45"/>
+    <rect x="1.15" y="13.8" width="58.7" height="62.6" rx="4.3" fill="url(#case)" stroke="#080d10" stroke-width="0.8"/>
+    <rect x="3.65" y="20.8" width="53.7" height="52.1" rx="2.7" fill="url(#plate)" stroke="#39434a" stroke-width="0.75"/>
+    <text x="30.5" y="31.6" text-anchor="middle" font-family="Droid Sans" font-size="8.1" font-weight="bold" fill="#334f7d">setra</text>
+    <text x="30.5" y="43" text-anchor="middle" font-family="Droid Sans" font-size="4.2" font-weight="bold" fill="#252a2d">MODEL 278</text>
+    <text x="30.5" y="50" text-anchor="middle" font-family="Droid Sans" font-size="2.6" fill="#252a2d">BAROMETRIC PRESSURE</text>
+    <rect x="4.35" y="74.1" width="20.1" height="14.1" rx="0.8" fill="#11181c" stroke="#38434a" stroke-width="0.55"/>
+    <path d="M46.1 73.4 L53.8 73.4 L53.1 76.2 L46.8 76.2 Z M47.7 75.7 L52.3 75.7 L52.8 87.9 L47.2 87.9 Z" fill="#bb9145" stroke="#60451e" stroke-width="0.5"/>
+  </g>
+</svg>

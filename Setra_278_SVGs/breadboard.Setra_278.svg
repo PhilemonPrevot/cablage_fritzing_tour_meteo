@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="61mm" height="91mm" viewBox="0 0 61 91" version="1.2" baseProfile="tiny">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#52616a"/>
+      <stop offset="0.22" stop-color="#aebbc1"/>
+      <stop offset="0.55" stop-color="#69777e"/>
+      <stop offset="0.82" stop-color="#c1c9cc"/>
+      <stop offset="1" stop-color="#45535a"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20282e"/>
+      <stop offset="0.3" stop-color="#10171c"/>
+      <stop offset="0.75" stop-color="#293137"/>
+      <stop offset="1" stop-color="#10161a"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e5e6df"/>
+      <stop offset="0.45" stop-color="#c8cbc5"/>
+      <stop offset="1" stop-color="#f0eee5"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#68491c"/>
+      <stop offset="0.35" stop-color="#c59a47"/>
+      <stop offset="0.68" stop-color="#e0bc69"/>
+      <stop offset="1" stop-color="#78511d"/>
+    </linearGradient>
+    <linearGradient id="screw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0ead4"/>
+      <stop offset="0.55" stop-color="#b5ac91"/>
+      <stop offset="1" stop-color="#726a58"/>
+    </linearGradient>
+  </defs>
+  <g id="breadboard">
+    <g id="artwork">
+      <path d="M30.5 0.65 C15.2 0.65 3.7 7.5 1.2 18.1 C0.25 22.2 0.35 68.3 1.5 73.8 C3.8 84.4 15.1 90.35 30.5 90.35 C45.9 90.35 57.2 84.4 59.5 73.8 C60.65 68.3 60.75 22.2 59.8 18.1 C57.3 7.5 45.8 0.65 30.5 0.65 Z" fill="url(#steel)" stroke="#354149" stroke-width="0.65"/>
+      <path d="M3.3 18.2 C6.4 9.2 16.3 3.3 30.5 3.3 C44.7 3.3 54.6 9.2 57.7 18.2" fill="none" stroke="#d7dddf" stroke-width="0.55" opacity="0.72"/>
+      <path d="M4.6 73.5 C8.2 83.3 17.1 87.6 30.5 87.6 C43.9 87.6 52.8 83.3 56.4 73.5" fill="none" stroke="#d5dcde" stroke-width="0.55" opacity="0.65"/>
+      <path d="M30.5 2.1 C27.6 2.1 25.7 4.1 25.7 6.7 C25.7 8.3 26.4 9.6 27.7 10.4 L27.7 13.6 L33.3 13.6 L33.3 10.4 C34.6 9.6 35.3 8.3 35.3 6.7 C35.3 4.1 33.4 2.1 30.5 2.1 Z" fill="#303a40" stroke="#d3dadd" stroke-width="0.65"/>
+      <ellipse cx="30.5" cy="6.4" rx="2.65" ry="3.15" fill="#74828a" stroke="#b8c2c6" stroke-width="0.4"/>
+      <path d="M30.5 78.1 C27.1 78.1 24.7 80.4 24.7 83.3 C24.7 86.4 27.2 88.8 30.5 88.8 C33.8 88.8 36.3 86.4 36.3 83.3 C36.3 80.4 33.9 78.1 30.5 78.1 Z" fill="#303a40" stroke="#d3dadd" stroke-width="0.65"/>
+      <path d="M30.5 78.1 L30.5 75.7 C28.9 75.7 27.7 76.8 27.7 78.1 L27.7 80.5 C29.4 79.4 31.6 79.4 33.3 80.5 L33.3 78.1 C33.3 76.8 32.1 75.7 30.5 75.7 Z" fill="#303a40" stroke="#d3dadd" stroke-width="0.55"/>
+      <ellipse cx="30.5" cy="83.4" rx="3.7" ry="3.9" fill="#74828a" stroke="#b8c2c6" stroke-width="0.45"/>
+
+      <rect x="1.15" y="13.8" width="58.7" height="62.6" rx="4.3" fill="url(#case)" stroke="#080d10" stroke-width="0.8"/>
+      <path d="M3.2 20.2 C10.6 15.5 20.1 14.5 30.5 14.5 C40.9 14.5 50.4 15.5 57.8 20.2 L57.8 26.4 C49 22.1 40.1 20.7 30.5 20.7 C20.9 20.7 12 22.1 3.2 26.4 Z" fill="#131a1f" stroke="#364047" stroke-width="0.5"/>
+      <rect x="3.65" y="20.8" width="53.7" height="52.1" rx="2.7" fill="url(#plate)" stroke="#39434a" stroke-width="0.75"/>
+      <rect x="4.45" y="21.55" width="52.1" height="50.7" rx="2.1" fill="none" stroke="#f1f0e9" stroke-width="0.4" opacity="0.85"/>
+      <rect x="0.9" y="26.4" width="1.4" height="3.1" rx="0.5" fill="#171e23"/>
+      <rect x="0.9" y="37.4" width="1.4" height="3.1" rx="0.5" fill="#171e23"/>
+      <rect x="0.9" y="48.4" width="1.4" height="3.1" rx="0.5" fill="#171e23"/>
+      <rect x="58.7" y="26.4" width="1.4" height="3.1" rx="0.5" fill="#171e23"/>
+      <rect x="58.7" y="37.4" width="1.4" height="3.1" rx="0.5" fill="#171e23"/>
+      <rect x="58.7" y="48.4" width="1.4" height="3.1" rx="0.5" fill="#171e23"/>
+
+      <text x="30.5" y="31.6" text-anchor="middle" font-family="Droid Sans" font-size="8.1" font-weight="bold" fill="#334f7d">setra</text>
+      <text x="7.2" y="37.9" font-family="Droid Sans" font-size="2.75" font-weight="bold" fill="#252a2d">Model: 278</text>
+      <text x="7.2" y="42.2" font-family="Droid Sans" font-size="2.75" font-weight="bold" fill="#252a2d">Range: 600-1100 mbar</text>
+      <text x="7.2" y="46.5" font-family="Droid Sans" font-size="2.75" font-weight="bold" fill="#252a2d">Output: 0-2.5 VDC</text>
+      <text x="7.2" y="50.8" font-family="Droid Sans" font-size="2.75" font-weight="bold" fill="#252a2d">Supply: 9.8-28 VDC</text>
+      <text x="7.2" y="55.2" font-family="Droid Sans" font-size="2.2" fill="#363a3b">Absolute pressure transducer</text>
+      <text x="12.2" y="68.9" font-family="Droid Sans" font-size="2.15" font-weight="bold" fill="#343a3b">Boxborough, MA</text>
+      <text x="5.2" y="68.2" font-family="Droid Sans" font-size="4.2" font-weight="bold" fill="#343a3b">CE</text>
+
+      <rect x="4.35" y="74.1" width="20.1" height="14.1" rx="0.8" fill="#11181c" stroke="#38434a" stroke-width="0.55"/>
+      <rect x="4.85" y="74.65" width="19.1" height="3.15" rx="0.35" fill="#2c3439" stroke="#111619" stroke-width="0.4"/>
+      <text x="6.75" y="76.95" text-anchor="middle" font-family="Droid Sans" font-size="1.35" font-weight="bold" fill="#d2d7d8">1</text>
+      <text x="10.25" y="76.95" text-anchor="middle" font-family="Droid Sans" font-size="1.35" font-weight="bold" fill="#d2d7d8">2</text>
+      <text x="13.75" y="76.95" text-anchor="middle" font-family="Droid Sans" font-size="1.35" font-weight="bold" fill="#d2d7d8">3</text>
+      <text x="17.25" y="76.95" text-anchor="middle" font-family="Droid Sans" font-size="1.35" font-weight="bold" fill="#d2d7d8">4</text>
+      <text x="20.75" y="76.95" text-anchor="middle" font-family="Droid Sans" font-size="1.35" font-weight="bold" fill="#d2d7d8">5</text>
+      <circle cx="6.75" cy="80.5" r="1.25" fill="url(#screw)" stroke="#151a1d" stroke-width="0.4"/>
+      <circle cx="10.25" cy="80.5" r="1.25" fill="url(#screw)" stroke="#151a1d" stroke-width="0.4"/>
+      <circle cx="13.75" cy="80.5" r="1.25" fill="url(#screw)" stroke="#151a1d" stroke-width="0.4"/>
+      <circle cx="17.25" cy="80.5" r="1.25" fill="url(#screw)" stroke="#151a1d" stroke-width="0.4"/>
+      <circle cx="20.75" cy="80.5" r="1.25" fill="url(#screw)" stroke="#151a1d" stroke-width="0.4"/>
+      <path d="M5.95 80.2 L7.55 80.8 M9.45 80.2 L11.05 80.8 M12.95 80.2 L14.55 80.8 M16.45 80.2 L18.05 80.8 M19.95 80.2 L21.55 80.8" fill="none" stroke="#38352e" stroke-width="0.35" stroke-linecap="round"/>
+      <text x="6.75" y="86.65" text-anchor="middle" font-family="Droid Sans" font-size="1.12" font-weight="bold" fill="#e2e4e3">TRIG</text>
+      <text x="10.25" y="86.65" text-anchor="middle" font-family="Droid Sans" font-size="1.12" font-weight="bold" fill="#e2e4e3">AGND</text>
+      <text x="13.75" y="86.65" text-anchor="middle" font-family="Droid Sans" font-size="1.12" font-weight="bold" fill="#e2e4e3">GND</text>
+      <text x="17.25" y="86.65" text-anchor="middle" font-family="Droid Sans" font-size="1.12" font-weight="bold" fill="#e2e4e3">SUP</text>
+      <text x="20.75" y="86.65" text-anchor="middle" font-family="Droid Sans" font-size="1.12" font-weight="bold" fill="#e2e4e3">VOUT</text>
+
+      <path d="M46.1 73.4 L53.8 73.4 L53.1 76.2 L46.8 76.2 Z" fill="#42484b" stroke="#171c1f" stroke-width="0.5"/>
+      <path d="M47.7 75.7 L52.3 75.7 L52.8 87.9 L47.2 87.9 Z" fill="url(#brass)" stroke="#60451e" stroke-width="0.5"/>
+      <path d="M47.45 78.1 L52.55 78.1 M47.35 81 L52.65 81 M47.25 83.9 L52.75 83.9 M47.2 86.4 L52.8 86.4" fill="none" stroke="#785821" stroke-width="0.55"/>
+      <ellipse cx="50" cy="76.1" rx="2.3" ry="0.7" fill="#d7b562" stroke="#68491c" stroke-width="0.35"/>
+    </g>
+    <g id="connectors">
+      <circle id="connector0pin" cx="6.75" cy="80.5" r="1.15" fill="#000000" fill-opacity="0" stroke="none"/>
+      <circle id="connector1pin" cx="10.25" cy="80.5" r="1.15" fill="#000000" fill-opacity="0" stroke="none"/>
+      <circle id="connector2pin" cx="13.75" cy="80.5" r="1.15" fill="#000000" fill-opacity="0" stroke="none"/>
+      <circle id="connector3pin" cx="17.25" cy="80.5" r="1.15" fill="#000000" fill-opacity="0" stroke="none"/>
+      <circle id="connector4pin" cx="20.75" cy="80.5" r="1.15" fill="#000000" fill-opacity="0" stroke="none"/>
+    </g>
+  </g>
+</svg>

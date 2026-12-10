@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="0.69in" height="0.25in" viewBox="0 0 690 250" version="1.2" baseProfile="tiny" x="0in" y="0in">
+  <circle id="connector0pin" cx="70" cy="125" r="27.5" fill="none" stroke="rgb(255,191,0)" stroke-width="20"/>
+  <circle id="connector1pin" cx="208" cy="125" r="27.5" fill="none" stroke="rgb(255,191,0)" stroke-width="20"/>
+  <circle id="connector2pin" cx="346" cy="125" r="27.5" fill="none" stroke="rgb(255,191,0)" stroke-width="20"/>
+  <circle id="connector3pin" cx="484" cy="125" r="27.5" fill="none" stroke="rgb(255,191,0)" stroke-width="20"/>
+  <circle id="connector4pin" cx="622" cy="125" r="27.5" fill="none" stroke="rgb(255,191,0)" stroke-width="20"/>
+</svg>
