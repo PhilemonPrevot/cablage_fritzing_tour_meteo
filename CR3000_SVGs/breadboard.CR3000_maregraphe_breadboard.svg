@@ -1,0 +1,836 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="241mm" height="178mm" viewBox="0 0 241 178" version="1.1" id="svg407" sodipodi:docname="breadboard.CR3000_maregraphe_breadboard.svg" inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)">
+  <sodipodi:namedview id="namedview407" pagecolor="#505050" bordercolor="#ffffff" borderopacity="1" inkscape:showpageshadow="0" inkscape:pageopacity="0" inkscape:pagecheckerboard="1" inkscape:deskcolor="#505050" inkscape:document-units="mm" inkscape:zoom="1.6597327" inkscape:cx="254.86032" inkscape:cy="418.44087" inkscape:window-width="1853" inkscape:window-height="1011" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="connectors"/>
+  <defs id="defs35">
+    <linearGradient id="case" x2="0" y2="1">
+      <stop offset="0" stop-color="#101315" id="stop1"/>
+      <stop offset=".18" stop-color="#303234" id="stop2"/>
+      <stop offset=".85" stop-color="#202224" id="stop3"/>
+      <stop offset="1" stop-color="#080a0b" id="stop4"/>
+    </linearGradient>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop offset="0" stop-color="#bdbfba" id="stop5"/>
+      <stop offset=".12" stop-color="#d0d1cb" id="stop6"/>
+      <stop offset=".75" stop-color="#c5c7c1" id="stop7"/>
+      <stop offset="1" stop-color="#a9aba6" id="stop8"/>
+    </linearGradient>
+    <linearGradient id="green" x2="0" y2="1">
+      <stop offset="0" stop-color="#78be63" id="stop9"/>
+      <stop offset=".28" stop-color="#53a64d" id="stop10"/>
+      <stop offset=".78" stop-color="#28803b" id="stop11"/>
+      <stop offset="1" stop-color="#15582d" id="stop12"/>
+    </linearGradient>
+    <linearGradient id="greenTop" x2="0" y2="1">
+      <stop offset="0" stop-color="#9bd07a" id="stop13"/>
+      <stop offset="1" stop-color="#4f9d48" id="stop14"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0e5c4" id="stop15"/>
+      <stop offset=".32" stop-color="#c7b995" id="stop16"/>
+      <stop offset=".6" stop-color="#f3ebd2" id="stop17"/>
+      <stop offset="1" stop-color="#998b6e" id="stop18"/>
+    </linearGradient>
+    <linearGradient id="button" x2="0" y2="1">
+      <stop offset="0" stop-color="#33383b" id="stop19"/>
+      <stop offset=".35" stop-color="#111416" id="stop20"/>
+      <stop offset="1" stop-color="#050607" id="stop21"/>
+    </linearGradient>
+    <g id="screw">
+      <ellipse rx="1.72" ry="1.55" fill="#21572e" opacity=".65" cy=".35" id="ellipse21"/>
+      <ellipse rx="1.55" ry="1.38" fill="url(#metal)" stroke="#6b654f" stroke-width=".28" id="ellipse22"/>
+      <path d="M-1.08-.72 1.08.72" fill="none" stroke="#514d40" stroke-width=".48" stroke-linecap="round" id="path22"/>
+      <path d="M-1.18-.88 1.18.56" fill="none" stroke="#fff4d5" stroke-width=".16" opacity=".8" id="path23"/>
+    </g>
+    <g id="slot">
+      <rect x="-1.85" y="-2.1" width="3.7" height="4.2" rx=".7" fill="#17602f" stroke="#a2d080" stroke-width=".35" id="rect23"/>
+      <path d="M-1.25-1.45 1.25 1.45" stroke="#164f2a" stroke-width=".42" id="path24"/>
+    </g>
+    <g id="key">
+      <rect width="12.2" height="8.5" rx="1.45" fill="#606262" opacity=".5" y=".7" id="rect24"/>
+      <rect width="11.5" height="7.9" rx="1.25" fill="url(#button)" stroke="#07090a" stroke-width=".45" id="rect25"/>
+      <path d="M1.2 1.1h9.1" stroke="#70787a" stroke-width=".35" opacity=".7" id="path25"/>
+    </g>
+    <g id="port">
+      <rect x="-10.1" y="-6.2" width="20.2" height="12.4" rx="2.1" fill="#333638" stroke="#777b7b" stroke-width=".55" id="rect26"/>
+      <rect x="-8.1" y="-4.7" width="16.2" height="9.4" rx="3.7" fill="#17191a" stroke="#050606" stroke-width=".4" id="rect27"/>
+      <path d="M-6.7-3.15h13.4v6.3H-6.7z" fill="#a2a3a0" stroke="#707270" stroke-width=".3" id="path27"/>
+      <g fill="#343738" id="g35">
+        <circle cx="-4.8" cy="-1.6" r=".42" id="circle27"/>
+        <circle cx="-2.4" cy="-1.6" r=".42" id="circle28"/>
+        <circle cx="0" cy="-1.6" r=".42" id="circle29"/>
+        <circle cx="2.4" cy="-1.6" r=".42" id="circle30"/>
+        <circle cx="4.8" cy="-1.6" r=".42" id="circle31"/>
+        <circle cx="-3.6" cy="1.55" r=".42" id="circle32"/>
+        <circle cx="-1.2" cy="1.55" r=".42" id="circle33"/>
+        <circle cx="1.2" cy="1.55" r=".42" id="circle34"/>
+        <circle cx="3.6" cy="1.55" r=".42" id="circle35"/>
+      </g>
+    </g>
+  </defs>
+  <!-- Differential input strips -->
+  <!-- Analog, excitation, pulse, and control terminals -->
+  <!-- Port and logo area -->
+  <!-- LCD, model name, and keypad -->
+  <!-- Lower connections -->
+  <!-- Mounting screws -->
+  <!-- Fritzing connector anchors: 14 top channels, 14 lower channels, 12 analog and 12 control -->
+  <g id="g13" inkscape:label="layer1">
+    <rect x="1" y=".6" width="239" height="176" rx="4.3" fill="url(#case)" stroke="#070808" stroke-width=".65" id="rect35"/>
+    <path d="M3.3 4.2Q3.3 2.2 6 2.2h229q2.7 0 2.7 2.3v158H3.3z" fill="url(#face)" stroke="#55595a" stroke-width=".75" id="path35"/>
+    <g id="g408" inkscape:label="Campbell_Logo" transform="matrix(1.267768,0,0,1.267768,-45.760808,-9.6336916)">
+      <path id="path3496" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 173.96254,31.501165 c 0,0.435787 -0.35411,0.789008 -0.78989,0.789008 h -4.57995 c -0.43535,0 -0.78901,-0.353221 -0.78901,-0.789008 v -0.290966 h 3.81964 v -2.501687 h -3.03063 c -0.43535,0 -0.78901,-0.353662 -0.78901,-0.789891 V 26.59625 c 0,-0.435345 0.35366,-0.789007 0.78901,-0.789007 h 4.57995 c 0.43578,0 0.78989,0.353662 0.78989,0.789007 v 0.395166 h -3.60506 v 0.592087 h 2.81517 c 0.43578,0 0.78989,0.353662 0.78989,0.789448 v 3.128214" gorn="0.2.0.0.0.0.0.0.0.0.819" stroke-width="0.441527" stroke="none"/>
+      <path id="path3500" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 167.18202,25.07475 v 4.359189 h 3.78962 v 0.217231 c 0,0.435786 -0.35455,0.789006 -0.7899,0.789006 h -4.69739 c -0.43711,0 -0.78989,-0.35322 -0.78989,-0.789006 v -4.785704 c 0,-0.436669 0.35278,-0.790332 0.78989,-0.790332 h 4.69739 c 0.43535,0 0.7899,0.353663 0.7899,0.790332 v 0.209284 h -3.78962" gorn="0.2.0.0.0.0.0.0.0.0.820" stroke-width="0.441527" stroke="none"/>
+      <path id="path3504" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 173.01502,22.816785 h -7.38054 c -1.18992,0 -2.15244,0.418567 -2.15244,1.616427 v 7.131091 c 0,0.571776 0.26049,1.066728 1.16386,1.492801 0.90865,0.429164 4.65191,1.489268 4.67973,1.498099 0.026,-0.01014 3.7702,-1.068935 4.67797,-1.498099 0.90381,-0.426073 1.1643,-0.921025 1.1643,-1.492801 v -7.131091 c 0,-1.19786 -0.96473,-1.616427 -2.15288,-1.616427 l 0.37044,-0.579282 c 1.30825,0 2.36924,0.45698 2.36924,1.76478 v 7.784991 c 0,0.624759 -0.28789,1.165187 -1.28176,1.630556 -0.99829,0.46846 -5.11641,1.706941 -5.14598,1.71798 -0.0295,-0.0098 -4.14771,-1.24952 -5.14687,-1.71798 -0.99432,-0.465369 -1.28131,-1.005797 -1.28131,-1.630556 v -7.784991 c 0,-1.3078 1.06054,-1.76478 2.36922,-1.76478 h 8.11746 l -0.37044,0.579282" gorn="0.2.0.0.0.0.0.0.0.0.821" stroke-width="0.441527" stroke="none"/>
+      <path id="path3416" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 199.02998,29.170303 c 0,-0.484717 0.39829,-0.631119 0.63959,-0.631119 h 1.67816 c 0.49777,0 0.52035,0.437797 0.52035,0.796925 h -0.72284 c 0,0 0.0529,-0.272698 -0.15911,-0.272698 h -0.99307 c -0.16545,0 -0.27869,0.120298 -0.27869,0.270934 v 0.70873 c 0,0.150636 0.11324,0.270934 0.27869,0.270934 h 0.99307 c 0.21202,0 0.15911,-0.272698 0.15911,-0.272698 h 0.72284 c 0,0.359128 -0.0226,0.796925 -0.52035,0.796925 h -1.67816 c -0.2413,0 -0.63959,-0.146402 -0.63959,-0.630766 v -1.037167" gorn="0.2.0.0.0.0.0.0.0.0.799" stroke-width="0.352778" stroke="none"/>
+      <path id="path3392" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 197.98893,30.840706 h 0.68156 v -2.299758 h -0.68156 z" gorn="0.2.0.0.0.0.0.0.0.0.793" stroke-width="0.352778" stroke="none"/>
+      <path id="path3376" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 195.04888,30.837178 v -2.296583 h 2.60068 v 0.528461 h -1.905 v 0.408869 h 1.72226 v 0.483306 h -1.72226 v 0.875947 h -0.69568" gorn="0.2.0.0.0.0.0.0.0.0.787" stroke-width="0.352778" stroke="none"/>
+      <path id="path3388" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 194.02864,30.840706 h 0.68122 v -2.299758 h -0.68122 z" gorn="0.2.0.0.0.0.0.0.0.0.791" stroke-width="0.352778" stroke="none"/>
+      <path id="path3368" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 192.65634,30.847056 h -0.69462 v -1.660525 h -1.03964 V 28.53742 h 2.76014 v 0.649111 h -1.02588 v 1.660525" gorn="0.2.0.0.0.0.0.0.0.0.785" stroke-width="0.352778" stroke="none"/>
+      <path id="path3360" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 189.87892,28.539537 h 0.69991 v 2.306814 h -1.16699 l -1.3081,-1.645003 h -0.01 v 1.645003 h -0.6985 v -2.306814 h 1.14264 l 1.33174,1.606197 h 0.009 v -1.606197" gorn="0.2.0.0.0.0.0.0.0.0.783" stroke-width="0.352778" stroke="none"/>
+      <path id="path3384" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 187.04894,29.069056 h -1.90571 v 0.409222 h 1.72368 v 0.482953 h -1.72368 v 0.386292 h 1.90571 v 0.497769 h -2.59997 v -2.304344 h 2.59997 v 0.528108" gorn="0.2.0.0.0.0.0.0.0.0.789" stroke-width="0.352778" stroke="none"/>
+      <path id="path3352" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 183.42803,30.840706 h 0.68121 v -2.299758 h -0.68121 z" gorn="0.2.0.0.0.0.0.0.0.0.781" stroke-width="0.352778" stroke="none"/>
+      <path id="path3408" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 180.24809,29.170303 c 0,-0.484717 0.39864,-0.631119 0.64029,-0.631119 h 1.67852 c 0.49741,0 0.51964,0.437797 0.51964,0.796925 h -0.72214 c 0,0 0.0536,-0.272698 -0.1591,-0.272698 h -0.99377 c -0.1651,0 -0.27835,0.120298 -0.27835,0.270934 v 0.70873 c 0,0.150636 0.11325,0.270934 0.27835,0.270934 h 0.99377 c 0.21273,0 0.1591,-0.272698 0.1591,-0.272698 h 0.72214 c 0,0.359128 -0.0222,0.796925 -0.51964,0.796925 h -1.67852 c -0.24165,0 -0.64029,-0.146402 -0.64029,-0.630766 v -1.037167" gorn="0.2.0.0.0.0.0.0.0.0.797" stroke-width="0.352778" stroke="none"/>
+      <path id="path3400" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 177.5825,29.948884 c -0.2346,0 -0.59584,-0.09419 -0.59584,-0.658989 0,-0.499533 0.3115,-0.750711 0.59584,-0.750711 h 1.73143 c 0.46602,0 0.58597,0.286808 0.58597,0.676981 h -0.72284 c 0,0 0,-0.152753 -0.13441,-0.152753 h -1.11443 c -0.33161,0 -0.31644,0.361244 0,0.361244 l 1.37301,0.0021 c 0.23354,0 0.59479,0.09454 0.59479,0.658636 0,0.500239 -0.31115,0.751064 -0.59479,0.751064 h -1.73108 c -0.46707,0 -0.58737,-0.286456 -0.58737,-0.676981 h 0.72249 c 0,0 0,0.1524 0.13546,0.1524 h 1.11443 c 0.33196,0 0.31644,-0.360891 0,-0.360891 l -1.37266,-0.0021" gorn="0.2.0.0.0.0.0.0.0.0.795" stroke-width="0.352778" stroke="none"/>
+      <path id="path3476" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 200.84925,26.810925 h 1.62066 v 0.523169 h -2.30187 v -2.305402 h 0.68121 v 1.782233" gorn="0.2.0.0.0.0.0.0.0.0.814" stroke-width="0.352778" stroke="none"/>
+      <path id="path3468" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 198.19848,26.810925 h 1.62101 v 0.523169 h -2.30222 v -2.305402 h 0.68121 v 1.782233" gorn="0.2.0.0.0.0.0.0.0.0.812" stroke-width="0.352778" stroke="none"/>
+      <path id="path3460" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 197.17789,25.556801 h -1.905 v 0.409222 h 1.72367 v 0.482953 h -1.72367 v 0.385939 h 1.905 v 0.497769 h -2.59927 v -2.303991 h 2.59927 v 0.528108" gorn="0.2.0.0.0.0.0.0.0.0.810" stroke-width="0.352778" stroke="none"/>
+      <path id="path3444" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 193.86778,26.117012 c 0.21026,0.06033 0.36195,0.322439 0.36195,0.533753 0,0.158044 -0.0183,0.678039 -0.70414,0.678039 h -2.30752 v -2.302228 h 2.30752 c 0.44979,0 0.59795,0.365125 0.59795,0.601486 0,0.180622 -0.0607,0.436033 -0.25576,0.48895" gorn="0.2.0.0.0.0.0.0.0.0.806" stroke-width="0.352778" stroke="none"/>
+      <path id="path3448" fill-opacity="1" style="fill:#d0d1cb;fill-opacity:1;fill-rule:nonzero" fill="#231f20" d="m 191.91833,25.903934 h 1.19944 c 0.14605,0 0.29881,0.01411 0.29881,-0.172861 0,-0.177447 -0.14852,-0.161925 -0.29881,-0.161925 h -1.19944 v 0.334786" gorn="0.2.0.0.0.0.0.0.0.0.807" stroke-width="0.352778" stroke="none"/>
+      <path id="path3452" fill-opacity="1" style="fill:#d0d1cb;fill-opacity:1;fill-rule:nonzero" fill="#231f20" d="m 191.91833,26.78482 h 1.30492 c 0.1457,0 0.29845,0.01411 0.29845,-0.172861 0,-0.177095 -0.14816,-0.161925 -0.29845,-0.161925 h -1.30492 v 0.334786" gorn="0.2.0.0.0.0.0.0.0.0.808" stroke-width="0.352778" stroke="none"/>
+      <path id="path3484" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 189.31306,25.022695 h 0.97084 c 0.43604,0.0078 0.57927,0.278694 0.57927,0.703086 v 0.269522 c 0,0.38347 -0.17322,0.667103 -0.57927,0.667103 h -1.49154 l -0.006,0.667456 h -0.68651 v -2.307167 h 1.21285 l 0.03,0.588786 h -0.55775 v 0.496711 h 1.13701 c 0.31573,0 0.3309,-0.496711 0,-0.496711 h -0.57926 l -0.03,-0.588786" gorn="0.2.0.0.0.0.0.0.0.0.816" stroke-width="0.352778" stroke="none"/>
+      <path id="path3436" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 187.74179,27.334448 h -0.68862 v -1.569861 h -0.008 l -1.06821,1.569861 h -0.4639 l -0.95039,-1.569861 h -0.008 v 1.569861 h -0.70379 v -2.30505 h 1.04951 l 0.84067,1.377597 h 0.008 l 0.9525,-1.377597 h 1.04069 v 2.30505" gorn="0.2.0.0.0.0.0.0.0.0.804" stroke-width="0.352778" stroke="none"/>
+      <path id="path3424" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 181.0556,27.324217 h -0.85196 l 1.18498,-2.293408 h 0.93698 l 1.17157,2.293408 h -0.82973 l -0.25823,-0.521053 h -1.09185 l -0.26176,0.521053" gorn="0.2.0.0.0.0.0.0.0.0.801" stroke-width="0.352778" stroke="none"/>
+      <path id="path3428" fill-opacity="1" style="fill:#d0d1cb;fill-opacity:1;fill-rule:nonzero" fill="#231f20" d="m 181.54913,26.221081 h 0.64876 l -0.31574,-0.649111 h -0.007 l -0.32597,0.649111" gorn="0.2.0.0.0.0.0.0.0.0.802" stroke-width="0.352778" stroke="none"/>
+      <path id="path3492" fill-opacity="1" style="fill-rule:nonzero" fill="#ffffff" d="m 176.99795,25.657695 c 0,-0.484717 0.39758,-0.631119 0.63923,-0.631119 h 1.67958 c 0.49777,0 0.51929,0.437797 0.51929,0.797277 h -0.72284 c 0,0 0.0536,-0.27305 -0.15911,-0.27305 h -0.99307 c -0.16616,0 -0.27763,0.120298 -0.27763,0.271286 v 0.708731 c 0,0.150283 0.11147,0.270933 0.27763,0.270933 h 0.99307 c 0.21273,0 0.15911,-0.272697 0.15911,-0.272697 h 0.72284 c 0,0.359128 -0.0215,0.796572 -0.51929,0.796572 h -1.67958 c -0.24165,0 -0.63923,-0.14605 -0.63923,-0.630414 v -1.037519" gorn="0.2.0.0.0.0.0.0.0.0.818" stroke-width="0.352778" stroke="none"/>
+    </g>
+    <path d="M3.4 164.5h234.2v4.1q0 3-3.2 3H6.5q-3.1 0-3.1-3z" fill="#252729" id="path36"/>
+    <path d="M5 5.2h231" stroke="#f1f0e6" stroke-width=".55" opacity=".65" id="path37"/>
+    <g fill="#adbbb4" opacity=".4" id="g39">
+      <path d="M17 7h115v1H17z" id="path38"/>
+      <path d="M15 37h118v.8H15z" id="path39"/>
+    </g>
+    <g id="g104" inkscape:label="terminal1">
+      <rect x="14.4" y="21.4" width="116.3" height="13.8" rx="1.6" fill="#15512b" opacity=".72" id="rect39"/>
+      <rect x="14.7" y="19.8" width="115.2" height="12.4" rx="1.2" fill="url(#green)" stroke="#296d35" stroke-width=".45" id="rect40"/>
+      <rect x="15.4" y="20.3" width="113.8" height="4.4" rx=".8" fill="url(#greenTop)" opacity=".92" id="rect41"/>
+      <rect x="15.8" y="24.1" width="112.8" height="7.2" fill="#56a34b" opacity=".8" id="rect42"/>
+      <path d="M16 31.6h112.4" stroke="#256435" stroke-width=".5" id="path42"/>
+      <g fill="#315f34" font-family="Droid Sans" font-size="2.45" text-anchor="middle" id="g48" inkscape:label="grey_text">
+        <text x="18.792822" y="27.25" id="text42">H1</text>
+        <text x="34.852394" y="27.26615" id="text43">H2</text>
+        <text x="50.877869" y="27.248804" id="text44">H3</text>
+        <text x="66.89856" y="27.25" id="text45">H4</text>
+        <text x="82.986839" y="27.232655" id="text46">H5</text>
+        <text x="99.006935" y="27.248804" id="text47">H6</text>
+        <text x="115.08445" y="27.25" id="text48">H7</text>
+        <g id="g5" inkscape:label="ground_symbol" transform="translate(-0.0454919,0.4110472)">
+          <path id="path3722" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-8" inkscape:label="ground_symbol" transform="translate(16.139583,0.4110472)">
+          <path id="path3722-9" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-7" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-2" inkscape:label="ground_symbol" transform="translate(32.014583,0.4110472)">
+          <path id="path3722-93" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-1" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-9" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-84" inkscape:label="ground_symbol" transform="translate(48.154167,0.4110472)">
+          <path id="path3722-5" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-36" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-1" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-6" inkscape:label="ground_symbol" transform="translate(64.029167,0.4110472)">
+          <path id="path3722-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-2" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-61" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-5" inkscape:label="ground_symbol" transform="translate(80.16875,0.4110472)">
+          <path id="path3722-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-76" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-5" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-69" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-7" inkscape:label="ground_symbol" transform="translate(96.254512,0.4110472)">
+          <path id="path3722-45" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-25" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-7" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <text x="24.222265" y="27.25" id="text42-4">L</text>
+        <text x="40.097267" y="27.25" id="text42-4-0">L</text>
+        <text x="56.236847" y="27.25" id="text42-4-8">L</text>
+        <text x="72.376434" y="27.25" id="text42-4-88">L</text>
+        <text x="87.986847" y="27.25" id="text42-4-3">L</text>
+        <text x="104.39101" y="27.25" id="text42-4-4">L</text>
+        <text x="120.26601" y="27.25" id="text42-4-2">L</text>
+      </g>
+      <g fill="#39768d" font-family="Droid Sans" font-size="2.45" text-anchor="middle" id="g62" inkscape:label="blue_text">
+        <text x="18.799999" y="17.950001" id="text49">1</text>
+        <text x="24.182898" y="17.950001" id="text50">2</text>
+        <text x="34.854786" y="17.950001" id="text51">3</text>
+        <text x="40.208973" y="17.950001" id="text52">4</text>
+        <text x="50.912563" y="17.950001" id="text53">5</text>
+        <text x="56.241627" y="17.950001" id="text54">6</text>
+        <text x="66.954185" y="17.950001" id="text55">7</text>
+        <text x="72.300598" y="17.950001" id="text56">8</text>
+        <text x="83.008972" y="17.950001" id="text57">9</text>
+        <text x="88.296768" y="17.950001" id="text58">10</text>
+        <text x="99.028473" y="17.950001" id="text59">11</text>
+        <text x="104.38804" y="17.950001" id="text60">12</text>
+        <text x="115.06351" y="17.950001" id="text61">13</text>
+        <text x="120.38421" y="17.950001" id="text62">14</text>
+      </g>
+      <g id="g75" inkscape:label="connectors">
+        <use xlink:href="#slot" x="18.8" y="22.5" id="use62"/>
+        <use xlink:href="#slot" x="18.799999" y="22.5" id="use62-6" transform="translate(5.3500002)"/>
+        <use xlink:href="#slot" x="27" y="22.5" id="use63" transform="translate(2.4999996)"/>
+        <use xlink:href="#slot" x="18.799999" y="22.5" id="use62-3" transform="translate(16.050001)"/>
+        <use xlink:href="#slot" x="35.25" y="22.5" id="use64" transform="translate(4.95)"/>
+        <use xlink:href="#slot" x="18.799999" y="22.5" id="use62-2" transform="translate(26.750001)"/>
+        <use xlink:href="#slot" x="43.5" y="22.5" id="use65" transform="translate(7.4000004)"/>
+        <use xlink:href="#slot" x="18.799999" y="22.5" id="use62-9" transform="translate(37.450001)"/>
+        <use xlink:href="#slot" x="51.700001" y="22.5" id="use66" transform="translate(9.9)"/>
+        <use xlink:href="#slot" x="18.799999" y="22.5" id="use62-0" transform="translate(48.150002)"/>
+        <use xlink:href="#slot" x="60" y="22.5" id="use67" transform="translate(12.300001)"/>
+        <use xlink:href="#slot" x="18.799999" y="22.5" id="use62-61" transform="translate(58.850002)"/>
+        <use xlink:href="#slot" x="68.150002" y="22.5" id="use68" transform="translate(14.85)"/>
+        <use xlink:href="#slot" x="18.799999" y="22.5" id="use62-92" transform="translate(69.550002)"/>
+        <use xlink:href="#slot" x="76.449997" y="22.5" id="use69" transform="translate(17.250005)"/>
+        <use xlink:href="#slot" x="84.599998" y="22.5" id="use70" transform="translate(14.450004)"/>
+        <use xlink:href="#slot" x="92.900002" y="22.5" id="use71" transform="translate(11.500001)"/>
+        <use xlink:href="#slot" x="101.1" y="22.5" id="use72" transform="translate(8.650004)"/>
+        <use xlink:href="#slot" x="109.35" y="22.5" id="use73" transform="translate(5.7500042)"/>
+        <use xlink:href="#slot" x="117.55" y="22.5" id="use74" transform="translate(2.8999998)"/>
+        <use xlink:href="#slot" x="125.8" y="22.5" id="use75"/>
+      </g>
+      <g id="g103" inkscape:label="screws">
+        <use xlink:href="#screw" x="18.8" y="29.2" id="use76"/>
+        <use xlink:href="#screw" x="23" y="29.200001" id="use77" transform="translate(1.1499994)"/>
+        <use xlink:href="#screw" x="27" y="29.200001" id="use78" transform="translate(2.4999996)"/>
+        <use xlink:href="#screw" x="31.200001" y="29.200001" id="use79" transform="translate(3.649999)"/>
+        <use xlink:href="#screw" x="35.25" y="29.200001" id="use80" transform="translate(4.95)"/>
+        <use xlink:href="#screw" x="39.349998" y="29.200001" id="use81" transform="translate(6.2000017)"/>
+        <use xlink:href="#screw" x="43.5" y="29.200001" id="use82" transform="translate(7.4000004)"/>
+        <use xlink:href="#screw" x="47.599998" y="29.200001" id="use83" transform="translate(8.6500021)"/>
+        <use xlink:href="#screw" x="51.700001" y="29.200001" id="use84" transform="translate(9.9)"/>
+        <use xlink:href="#screw" x="55.799999" y="29.200001" id="use85" transform="translate(11.150002)"/>
+        <use xlink:href="#screw" x="60" y="29.200001" id="use86" transform="translate(12.300001)"/>
+        <use xlink:href="#screw" x="64" y="29.200001" id="use87" transform="translate(13.650001)"/>
+        <use xlink:href="#screw" x="68.150002" y="29.200001" id="use88" transform="translate(14.85)"/>
+        <use xlink:href="#screw" x="72.25" y="29.200001" id="use89" transform="translate(16.100002)"/>
+        <use xlink:href="#screw" x="76.449997" y="29.200001" id="use90" transform="translate(17.250005)"/>
+        <use xlink:href="#screw" x="80.550003" y="29.200001" id="use91" transform="translate(18.499999)"/>
+        <use xlink:href="#screw" x="84.599998" y="29.200001" id="use92" transform="translate(19.800004)"/>
+        <use xlink:href="#screw" x="88.699997" y="29.200001" id="use93" transform="translate(21.050006)"/>
+        <use xlink:href="#screw" x="92.900002" y="29.200001" id="use94" transform="translate(22.200001)"/>
+        <use xlink:href="#screw" x="97" y="29.200001" id="use95" transform="translate(23.450003)"/>
+        <use xlink:href="#screw" x="125.8" y="29.2" id="use102"/>
+      </g>
+    </g>
+    <g id="g169" inkscape:label="terminal2">
+      <rect x="14.4" y="49.2" width="116.3" height="13.8" rx="1.6" fill="#15512b" opacity=".72" id="rect104"/>
+      <rect x="14.7" y="47.6" width="115.2" height="12.4" rx="1.2" fill="url(#green)" stroke="#296d35" stroke-width=".45" id="rect105"/>
+      <rect x="15.4" y="48.1" width="113.8" height="4.4" rx=".8" fill="url(#greenTop)" opacity=".92" id="rect106"/>
+      <rect x="15.8" y="51.9" width="112.8" height="7.2" fill="#56a34b" opacity=".8" id="rect107"/>
+      <path d="M16 59.4h112.4" stroke="#256435" stroke-width=".5" id="path107"/>
+      <g fill="#315f34" font-family="'Droid Sans'" font-size="2.45px" text-anchor="middle" id="g48-6" inkscape:label="grey_text" transform="translate(0,27.81112)">
+        <text x="18.792822" y="27.25" id="text42-43">H8</text>
+        <text x="34.852394" y="27.26615" id="text43-3">H9</text>
+        <text x="50.877869" y="27.248804" id="text44-3">H10</text>
+        <text x="66.89856" y="27.25" id="text45-8">H11</text>
+        <text x="82.986839" y="27.232655" id="text46-6">H12</text>
+        <text x="99.006935" y="27.248804" id="text47-0">H13</text>
+        <text x="115.08445" y="27.25" id="text48-4">H14</text>
+        <g id="g5-88" inkscape:label="ground_symbol" transform="translate(-0.0454919,0.4110472)">
+          <path id="path3722-8" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-9" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-7" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-76" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-8-4" inkscape:label="ground_symbol" transform="translate(16.139583,0.4110472)">
+          <path id="path3722-9-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-7-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-3-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-6-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-2-9" inkscape:label="ground_symbol" transform="translate(32.014583,0.4110472)">
+          <path id="path3722-93-2" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-1-5" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-9-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-4-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-84-5" inkscape:label="ground_symbol" transform="translate(48.154167,0.4110472)">
+          <path id="path3722-5-9" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-0-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-36-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-1-9" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-6-2" inkscape:label="ground_symbol" transform="translate(64.029167,0.4110472)">
+          <path id="path3722-3-2" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-2-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-0-7" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-61-7" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-5-5" inkscape:label="ground_symbol" transform="translate(80.16875,0.4110472)">
+          <path id="path3722-4-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-76-8" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-5-1" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-69-2" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-7-8" inkscape:label="ground_symbol" transform="translate(96.254512,0.4110472)">
+          <path id="path3722-45-9" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-25-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-4-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-7-8" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <text x="24.222265" y="27.25" id="text42-4-02">L</text>
+        <text x="40.097267" y="27.25" id="text42-4-0-1">L</text>
+        <text x="56.236847" y="27.25" id="text42-4-8-0">L</text>
+        <text x="72.376434" y="27.25" id="text42-4-88-5">L</text>
+        <text x="87.986847" y="27.25" id="text42-4-3-1">L</text>
+        <text x="104.39101" y="27.25" id="text42-4-4-1">L</text>
+        <text x="120.26601" y="27.25" id="text42-4-2-0">L</text>
+      </g>
+      <g fill="#39768d" font-family="'Droid Sans'" font-size="2.45px" text-anchor="middle" id="g62-2" inkscape:label="blue_text" transform="translate(0,27.799999)">
+        <text x="18.799999" y="17.950001" id="text49-1">15</text>
+        <text x="24.182898" y="17.950001" id="text50-2">16</text>
+        <text x="34.854786" y="17.950001" id="text51-0">17</text>
+        <text x="40.208973" y="17.950001" id="text52-7">18</text>
+        <text x="50.912563" y="17.950001" id="text53-3">19</text>
+        <text x="56.241627" y="17.950001" id="text54-1">20</text>
+        <text x="66.954185" y="17.950001" id="text55-1">21</text>
+        <text x="72.300598" y="17.950001" id="text56-9">22</text>
+        <text x="83.008972" y="17.950001" id="text57-0">23</text>
+        <text x="88.296768" y="17.950001" id="text58-5">24</text>
+        <text x="99.028473" y="17.950001" id="text59-6">25</text>
+        <text x="104.38804" y="17.950001" id="text60-7">26</text>
+        <text x="115.06351" y="17.950001" id="text61-7">27</text>
+        <text x="120.38421" y="17.950001" id="text62-4">28</text>
+      </g>
+      <g id="g140" inkscape:label="connectors">
+        <use xlink:href="#slot" x="18.8" y="50.3" id="use127"/>
+        <use xlink:href="#slot" x="18.799999" y="50.299999" id="use127-37" transform="translate(37.450001)"/>
+        <use xlink:href="#slot" x="18.799999" y="50.299999" id="use127-2" transform="translate(48.150002)"/>
+        <use xlink:href="#slot" x="18.799999" y="50.299999" id="use127-7" transform="translate(58.850002)"/>
+        <use xlink:href="#slot" x="18.799999" y="50.299999" id="use127-30" transform="translate(69.550002)"/>
+        <use xlink:href="#slot" x="18.799999" y="50.299999" id="use127-68" transform="translate(80.250003)"/>
+        <use xlink:href="#slot" x="18.799999" y="50.299999" id="use127-31" transform="translate(90.950003)"/>
+        <use xlink:href="#slot" x="18.799999" y="50.299999" id="use127-20" transform="translate(101.65)"/>
+        <use xlink:href="#slot" x="27" y="50.299999" id="use128" transform="translate(-2.8500006)"/>
+        <use xlink:href="#slot" x="35.25" y="50.299999" id="use129" transform="translate(-5.7500004)"/>
+        <use xlink:href="#slot" x="43.5" y="50.299999" id="use130" transform="translate(-8.6500002)"/>
+        <use xlink:href="#slot" x="51.700001" y="50.299999" id="use131" transform="translate(-11.500001)"/>
+        <use xlink:href="#slot" x="60" y="50.299999" id="use132" transform="translate(-14.45)"/>
+        <use xlink:href="#slot" x="68.150002" y="50.299999" id="use133" transform="translate(-17.250001)"/>
+        <use xlink:href="#slot" x="76.449997" y="50.299999" id="use134" transform="translate(-14.849996)"/>
+        <use xlink:href="#slot" x="84.599998" y="50.299999" id="use135" transform="translate(-12.299997)"/>
+        <use xlink:href="#slot" x="92.900002" y="50.299999" id="use136" transform="translate(-9.9)"/>
+        <use xlink:href="#slot" x="101.1" y="50.299999" id="use137" transform="translate(-7.3999966)"/>
+        <use xlink:href="#slot" x="109.35" y="50.299999" id="use138" transform="translate(-4.9499962)"/>
+        <use xlink:href="#slot" x="117.55" y="50.299999" id="use139" transform="translate(-2.4500004)"/>
+        <use xlink:href="#slot" x="125.8" y="50.3" id="use140"/>
+      </g>
+      <g id="g168" inkscape:label="screws">
+        <use xlink:href="#screw" x="18.8" y="57.2" id="use141"/>
+        <use xlink:href="#screw" x="23" y="57.200001" id="use142" transform="translate(1.1499994)"/>
+        <use xlink:href="#screw" x="27" y="57.200001" id="use143" transform="translate(2.4999996)"/>
+        <use xlink:href="#screw" x="31.200001" y="57.200001" id="use144" transform="translate(3.649999)"/>
+        <use xlink:href="#screw" x="35.25" y="57.200001" id="use145" transform="translate(4.95)"/>
+        <use xlink:href="#screw" x="39.349998" y="57.200001" id="use146" transform="translate(6.2000017)"/>
+        <use xlink:href="#screw" x="43.5" y="57.200001" id="use147" transform="translate(7.4000004)"/>
+        <use xlink:href="#screw" x="47.599998" y="57.200001" id="use148" transform="translate(8.6500021)"/>
+        <use xlink:href="#screw" x="51.700001" y="57.200001" id="use149" transform="translate(9.9)"/>
+        <use xlink:href="#screw" x="55.799999" y="57.200001" id="use150" transform="translate(11.150002)"/>
+        <use xlink:href="#screw" x="60" y="57.200001" id="use151" transform="translate(12.300001)"/>
+        <use xlink:href="#screw" x="64" y="57.200001" id="use152" transform="translate(13.650001)"/>
+        <use xlink:href="#screw" x="68.150002" y="57.200001" id="use153" transform="translate(14.85)"/>
+        <use xlink:href="#screw" x="72.25" y="57.200001" id="use154" transform="translate(16.100002)"/>
+        <use xlink:href="#screw" x="76.449997" y="57.200001" id="use155" transform="translate(17.250005)"/>
+        <use xlink:href="#screw" x="80.550003" y="57.200001" id="use156" transform="translate(18.499999)"/>
+        <use xlink:href="#screw" x="84.599998" y="57.200001" id="use157" transform="translate(19.800004)"/>
+        <use xlink:href="#screw" x="88.699997" y="57.200001" id="use158" transform="translate(21.050006)"/>
+        <use xlink:href="#screw" x="92.900002" y="57.200001" id="use159" transform="translate(22.200001)"/>
+        <use xlink:href="#screw" x="97" y="57.200001" id="use160" transform="translate(23.450003)"/>
+        <use xlink:href="#screw" x="125.8" y="57.2" id="use167"/>
+      </g>
+    </g>
+    <g id="g220" inkscape:label="terminal3">
+      <rect x="14.4" y="79.3" width="116.3" height="13.8" rx="1.6" fill="#15512b" opacity=".72" id="rect169"/>
+      <rect x="14.7" y="77.7" width="115.2" height="12.4" rx="1.2" fill="url(#green)" stroke="#296d35" stroke-width=".45" id="rect170"/>
+      <rect x="15.4" y="78.2" width="113.8" height="4.3" rx=".8" fill="url(#greenTop)" opacity=".92" id="rect171"/>
+      <rect x="15.8" y="81.9" width="112.8" height="7.3" fill="#56a34b" opacity=".8" id="rect172"/>
+      <path d="M16 89.5h112.4" stroke="#256435" stroke-width=".5" id="path172"/>
+      <g fill="#315f34" font-family="'Droid Sans'" font-size="2.45px" text-anchor="middle" id="g48-6-8" inkscape:label="grey_text" transform="translate(0,58.02712)">
+        <text x="18.792822" y="27.25" id="text42-43-6">VX1</text>
+        <text x="34.852394" y="27.26615" id="text43-3-2">VX3</text>
+        <text x="50.877869" y="27.248804" id="text44-3-8">CA1</text>
+        <text x="66.89856" y="27.25" id="text45-8-4">IX1</text>
+        <text x="82.986839" y="27.232655" id="text46-6-7">IXR</text>
+        <text x="77.614723" y="27.25" id="text46-6-7-2">IX3</text>
+        <text x="125.77787" y="27.248804" id="text47-0-2">P4</text>
+        <text x="115.08445" y="27.25" id="text48-4-4">P3</text>
+        <g id="g5-88-0" inkscape:label="ground_symbol" transform="translate(-0.0454919,0.4110472)">
+          <path id="path3722-8-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-9-2" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-7-9" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-76-9" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-8-4-0" inkscape:label="ground_symbol" transform="translate(16.139583,0.4110472)">
+          <path id="path3722-9-3-8" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-7-0-1" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-3-3-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-6-0-1" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-2-9-1" inkscape:label="ground_symbol" transform="translate(32.014583,0.4110472)">
+          <path id="path3722-93-2-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-1-5-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-9-4-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-4-0-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-6-2-9" inkscape:label="ground_symbol" transform="translate(58.555003,0.4110472)">
+          <path id="path3722-3-2-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-2-4-3" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-0-7-8" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-61-7-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-5-5-5" inkscape:label="ground_symbol" transform="translate(80.16875,0.4110472)">
+          <path id="path3722-4-4-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-76-8-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-5-1-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-69-2-0" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-7-8-0" inkscape:label="ground_symbol" transform="translate(90.834162,0.4110472)">
+          <path id="path3722-45-9-4" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-25-3-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-4-6-2" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-7-8-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <g id="g5-7-8-0-0" inkscape:label="ground_symbol" transform="translate(69.483575,0.41104758)">
+          <path id="path3722-45-9-4-2" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.178602,26.930702 h 0.733425" gorn="0.2.0.0.0.0.0.0.0.0.871" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3726-25-3-6-7" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.92178,26.479499 h 1.247069" gorn="0.2.0.0.0.0.0.0.0.0.872" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3734-4-6-2-6" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 29.545491,24.961144 v 1.067153" gorn="0.2.0.0.0.0.0.0.0.0.874" stroke-width="0.180622" stroke="#ffffff"/>
+          <path id="path3730-7-8-6-1" style="fill:none;fill-opacity:1;stroke:#315f34;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 28.665311,26.028297 h 1.760361" gorn="0.2.0.0.0.0.0.0.0.0.873" stroke-width="0.180622" stroke="#ffffff"/>
+        </g>
+        <text x="24.222265" y="27.25" id="text42-4-02-7">VX2</text>
+        <text x="40.097267" y="27.25" id="text42-4-0-1-5">VX4</text>
+        <text x="56.236847" y="27.25" id="text42-4-8-0-6">CA2</text>
+        <text x="72.376434" y="27.25" id="text42-4-88-5-9">IX2</text>
+        <text x="93.461014" y="27.25" id="text42-4-3-1-8-9">P1</text>
+        <text x="104.39101" y="27.25" id="text42-4-4-1-7">P2</text>
+      </g>
+      <g id="g191" inkscape:label="connectors">
+        <use xlink:href="#slot" x="18.8" y="80.5" id="use178"/>
+        <use xlink:href="#slot" x="18.799999" y="80.5" id="use178-9" transform="translate(5.3500002)"/>
+        <use xlink:href="#slot" x="18.799999" y="80.5" id="use178-6" transform="translate(16.050001)"/>
+        <use xlink:href="#slot" x="18.799999" y="80.5" id="use178-5" transform="translate(26.750001)"/>
+        <use xlink:href="#slot" x="18.799999" y="80.5" id="use178-8" transform="translate(37.450001)"/>
+        <use xlink:href="#slot" x="18.799999" y="80.5" id="use178-7" transform="translate(48.150002)"/>
+        <use xlink:href="#slot" x="18.799999" y="80.5" id="use178-2" transform="translate(58.850002)"/>
+        <use xlink:href="#slot" x="18.799999" y="80.5" id="use178-1" transform="translate(69.550002)"/>
+        <use xlink:href="#slot" x="27" y="80.5" id="use179" transform="translate(2.4999996)"/>
+        <use xlink:href="#slot" x="35.25" y="80.5" id="use180" transform="translate(4.95)"/>
+        <use xlink:href="#slot" x="43.5" y="80.5" id="use181" transform="translate(7.4000004)"/>
+        <use xlink:href="#slot" x="51.700001" y="80.5" id="use182" transform="translate(9.9)"/>
+        <use xlink:href="#slot" x="60" y="80.5" id="use183" transform="translate(12.300001)"/>
+        <use xlink:href="#slot" x="68.150002" y="80.5" id="use184" transform="translate(14.85)"/>
+        <use xlink:href="#slot" x="76.449997" y="80.5" id="use185" transform="translate(17.250005)"/>
+        <use xlink:href="#slot" x="84.599998" y="80.5" id="use186" transform="translate(14.450004)"/>
+        <use xlink:href="#slot" x="92.900002" y="80.5" id="use187" transform="translate(11.500001)"/>
+        <use xlink:href="#slot" x="101.1" y="80.5" id="use188" transform="translate(8.650004)"/>
+        <use xlink:href="#slot" x="109.35" y="80.5" id="use189" transform="translate(5.7500042)"/>
+        <use xlink:href="#slot" x="117.55" y="80.5" id="use190" transform="translate(2.8999998)"/>
+        <use xlink:href="#slot" x="125.8" y="80.5" id="use191"/>
+      </g>
+      <g id="g219" inkscape:label="screws">
+        <use xlink:href="#screw" x="18.8" y="87.3" id="use192"/>
+        <use xlink:href="#screw" x="23" y="87.300003" id="use193" transform="translate(1.1499994)"/>
+        <use xlink:href="#screw" x="27" y="87.300003" id="use194" transform="translate(2.4999996)"/>
+        <use xlink:href="#screw" x="31.200001" y="87.300003" id="use195" transform="translate(3.649999)"/>
+        <use xlink:href="#screw" x="35.25" y="87.300003" id="use196" transform="translate(4.95)"/>
+        <use xlink:href="#screw" x="39.349998" y="87.300003" id="use197" transform="translate(6.2000017)"/>
+        <use xlink:href="#screw" x="43.5" y="87.300003" id="use198" transform="translate(7.4000004)"/>
+        <use xlink:href="#screw" x="47.599998" y="87.300003" id="use199" transform="translate(8.6500021)"/>
+        <use xlink:href="#screw" x="51.700001" y="87.300003" id="use200" transform="translate(9.9)"/>
+        <use xlink:href="#screw" x="55.799999" y="87.300003" id="use201" transform="translate(11.150002)"/>
+        <use xlink:href="#screw" x="60" y="87.300003" id="use202" transform="translate(12.300001)"/>
+        <use xlink:href="#screw" x="64" y="87.300003" id="use203" transform="translate(13.650001)"/>
+        <use xlink:href="#screw" x="68.150002" y="87.300003" id="use204" transform="translate(14.85)"/>
+        <use xlink:href="#screw" x="72.25" y="87.300003" id="use205" transform="translate(16.100002)"/>
+        <use xlink:href="#screw" x="76.449997" y="87.300003" id="use206" transform="translate(17.250005)"/>
+        <use xlink:href="#screw" x="80.550003" y="87.300003" id="use207" transform="translate(18.499999)"/>
+        <use xlink:href="#screw" x="84.599998" y="87.300003" id="use208" transform="translate(19.800004)"/>
+        <use xlink:href="#screw" x="88.699997" y="87.300003" id="use209" transform="translate(21.050006)"/>
+        <use xlink:href="#screw" x="92.900002" y="87.300003" id="use210" transform="translate(22.200001)"/>
+        <use xlink:href="#screw" x="97" y="87.300003" id="use211" transform="translate(23.450003)"/>
+        <use xlink:href="#screw" x="125.8" y="87.3" id="use218"/>
+      </g>
+    </g>
+    <g id="g292" inkscape:label="terminal4">
+      <rect x="14.4" y="105.6" width="116.3" height="15.1" rx="1.6" fill="#15512b" opacity=".72" id="rect220"/>
+      <rect x="14.7" y="103.8" width="115.2" height="13.8" rx="1.2" fill="url(#green)" stroke="#296d35" stroke-width=".45" id="rect221"/>
+      <rect x="15.4" y="104.3" width="113.8" height="4.5" rx=".8" fill="url(#greenTop)" opacity=".92" id="rect222"/>
+      <rect x="15.8" y="108.2" width="112.8" height="8.3" fill="#56a34b" opacity=".8" id="rect223"/>
+      <path d="M16 116.8h112.4" stroke="#256435" stroke-width=".5" id="path223"/>
+      <g fill="#315f34" font-family="'Droid Sans'" font-size="2.05px" text-anchor="middle" id="g250" inkscape:label="grey_text" transform="translate(-0.77227788)">
+        <text x="19.609314" y="112.4" id="text223">C1</text>
+        <text x="24.967321" y="112.4" id="text224">C2</text>
+        <text x="30.296801" y="112.4" id="text225">C3</text>
+        <text x="35.622276" y="112.4" id="text226">C4</text>
+        <text x="40.998802" y="112.4" id="text227">G</text>
+        <text x="46.354309" y="112.4" id="text228">C5</text>
+        <text x="51.679287" y="112.4" id="text229">C6</text>
+        <text x="57.052307" y="112.4" id="text230">C7</text>
+        <text x="62.384792" y="112.4" id="text231">C8</text>
+        <text x="67.748802" y="112.4" id="text232">G</text>
+        <text x="73.001709" y="112.4" id="text233">5V</text>
+        <text x="78.448807" y="112.4" id="text234">G</text>
+        <text x="83.799309" y="112.4" id="text235">SW1</text>
+        <text x="89.15731" y="112.4" id="text236">SW2</text>
+        <text x="94.498802" y="112.4" id="text237">G</text>
+        <text x="99.718178" y="112.4" id="text238">12V</text>
+        <text x="105.06818" y="112.4" id="text239">12V</text>
+        <text x="110.54881" y="112.4" id="text240">G</text>
+        <text x="115.87228" y="112.4" id="text241">---</text>
+        <text x="121.25481" y="112.4" id="text242">SDM</text>
+        <text x="126.57228" y="112.4" id="text243">---</text>
+      </g>
+      <g id="g263" inkscape:label="connectors">
+        <use xlink:href="#slot" x="18.8" y="106.5" id="use250"/>
+        <use xlink:href="#slot" x="18.799999" y="106.5" id="use250-1" transform="translate(5.3500002)"/>
+        <use xlink:href="#slot" x="27" y="106.5" id="use251" transform="translate(2.4999996)"/>
+        <use xlink:href="#slot" x="18.799999" y="106.5" id="use250-4" transform="translate(16.050001)"/>
+        <use xlink:href="#slot" x="35.25" y="106.5" id="use252" transform="translate(4.95)"/>
+        <use xlink:href="#slot" x="18.799999" y="106.5" id="use250-9" transform="translate(26.750001)"/>
+        <use xlink:href="#slot" x="43.5" y="106.5" id="use253" transform="translate(7.4000004)"/>
+        <use xlink:href="#slot" x="18.799999" y="106.5" id="use250-7" transform="translate(37.450001)"/>
+        <use xlink:href="#slot" x="51.700001" y="106.5" id="use254" transform="translate(9.9)"/>
+        <use xlink:href="#slot" x="18.799999" y="106.5" id="use250-5" transform="translate(48.150002)"/>
+        <use xlink:href="#slot" x="60" y="106.5" id="use255" transform="translate(12.300001)"/>
+        <use xlink:href="#slot" x="18.799999" y="106.5" id="use250-76" transform="translate(58.850002)"/>
+        <use xlink:href="#slot" x="68.150002" y="106.5" id="use256" transform="translate(14.85)"/>
+        <use xlink:href="#slot" x="18.799999" y="106.5" id="use250-6" transform="translate(69.550002)"/>
+        <use xlink:href="#slot" x="76.449997" y="106.5" id="use257" transform="translate(17.250005)"/>
+        <use xlink:href="#slot" x="84.599998" y="106.5" id="use258" transform="translate(14.450004)"/>
+        <use xlink:href="#slot" x="92.900002" y="106.5" id="use259" transform="translate(11.500001)"/>
+        <use xlink:href="#slot" x="101.1" y="106.5" id="use260" transform="translate(8.650004)"/>
+        <use xlink:href="#slot" x="109.35" y="106.5" id="use261" transform="translate(5.7500042)"/>
+        <use xlink:href="#slot" x="117.55" y="106.5" id="use262" transform="translate(2.8999998)"/>
+        <use xlink:href="#slot" x="125.8" y="106.5" id="use263"/>
+      </g>
+      <g id="g291" inkscape:label="screws">
+        <use xlink:href="#screw" x="18.8" y="114.8" id="use264"/>
+        <use xlink:href="#screw" x="23" y="114.8" id="use265" transform="translate(1.1499994)"/>
+        <use xlink:href="#screw" x="27" y="114.8" id="use266" transform="translate(2.4999996)"/>
+        <use xlink:href="#screw" x="31.200001" y="114.8" id="use267" transform="translate(3.649999)"/>
+        <use xlink:href="#screw" x="35.25" y="114.8" id="use268" transform="translate(4.95)"/>
+        <use xlink:href="#screw" x="39.349998" y="114.8" id="use269" transform="translate(6.2000017)"/>
+        <use xlink:href="#screw" x="43.5" y="114.8" id="use270" transform="translate(7.4000004)"/>
+        <use xlink:href="#screw" x="47.599998" y="114.8" id="use271" transform="translate(8.6500021)"/>
+        <use xlink:href="#screw" x="51.700001" y="114.8" id="use272" transform="translate(9.9)"/>
+        <use xlink:href="#screw" x="55.799999" y="114.8" id="use273" transform="translate(11.150002)"/>
+        <use xlink:href="#screw" x="60" y="114.8" id="use274" transform="translate(12.300001)"/>
+        <use xlink:href="#screw" x="64" y="114.8" id="use275" transform="translate(13.650001)"/>
+        <use xlink:href="#screw" x="68.150002" y="114.8" id="use276" transform="translate(14.85)"/>
+        <use xlink:href="#screw" x="72.25" y="114.8" id="use277" transform="translate(16.100002)"/>
+        <use xlink:href="#screw" x="76.449997" y="114.8" id="use278" transform="translate(17.250005)"/>
+        <use xlink:href="#screw" x="80.550003" y="114.8" id="use279" transform="translate(18.499999)"/>
+        <use xlink:href="#screw" x="84.599998" y="114.8" id="use280" transform="translate(19.800004)"/>
+        <use xlink:href="#screw" x="88.699997" y="114.8" id="use281" transform="translate(21.050006)"/>
+        <use xlink:href="#screw" x="92.900002" y="114.8" id="use282" transform="translate(22.200001)"/>
+        <use xlink:href="#screw" x="97" y="114.8" id="use283" transform="translate(23.450003)"/>
+        <use xlink:href="#screw" x="125.8" y="114.8" id="use290"/>
+      </g>
+      <g id="g6" inkscape:label="COM1" transform="translate(-1.1747217e-5,57.76702)">
+        <path id="path3880" style="stroke:#555d5a;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 18.095038,43.943943 v -1.685739 h 0.480758" gorn="0.2.0.0.0.0.0.0.0.0.902" stroke-width="0.263106" stroke="#0095da"/>
+        <path id="path3884" style="stroke:#555d5a;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="M 24.953932,43.943943 V 42.258204 H 24.473174" gorn="0.2.0.0.0.0.0.0.0.0.903" stroke-width="0.263106" stroke="#0095da"/>
+        <path id="path34885" d="M 19.119797,45.146916 H 18.926321 V 43.804195 H 18.493852 V 43.63455 h 1.057382 v 0.169645 h -0.431437 z" gorn="0.2.0.0.0.0.0.0.0.0.887.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <path id="path34882" d="m 20.052633,44.564518 -0.365221,-0.553432 h 0.214165 l 0.258657,0.424129 0.258652,-0.424129 h 0.214166 l -0.367289,0.553432 0.385914,0.582398 h -0.214166 l -0.277277,-0.451023 -0.27935,0.451023 h -0.214166 z" gorn="0.2.0.0.0.0.0.0.0.0.888.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <path id="path34879" d="m 22.474222,44.522107 v 0.624809 H 22.281783 V 43.63455 h 0.368326 q 0.275209,0 0.406606,0.10656 0.131396,0.106564 0.131396,0.322751 0,0.08995 -0.02585,0.157241 -0.02484,0.06723 -0.06723,0.115852 -0.04138,0.04762 -0.09521,0.07971 -0.05379,0.0321 -0.110702,0.05274 l 0.411777,0.677567 h -0.226583 l -0.363152,-0.624808 z m 0,-0.163442 h 0.16968 q 0.09314,0 0.158296,-0.0176 0.0652,-0.01856 0.106564,-0.05385 0.0424,-0.03626 0.06105,-0.08899 0.01968,-0.05386 0.01968,-0.125163 0,-0.07447 -0.02175,-0.12621 -0.02069,-0.05178 -0.06414,-0.08483 -0.0424,-0.03306 -0.108638,-0.04762 -0.06521,-0.01552 -0.155192,-0.01552 h -0.165547 z" gorn="0.2.0.0.0.0.0.0.0.0.889.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke:none;stroke-width:1.09196;stroke-opacity:1"/>
+        <path id="path34876" d="m 23.865605,44.564518 -0.365221,-0.553432 h 0.214166 l 0.258652,0.424129 0.258655,-0.424129 h 0.214167 l -0.36729,0.553432 0.385916,0.582398 h -0.214166 l -0.277282,-0.451023 -0.279347,0.451023 h -0.214166 z" gorn="0.2.0.0.0.0.0.0.0.0.890.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.72011px;font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans';writing-mode:lr-tb;direction:ltr;fill:#555d5a;fill-opacity:1;stroke:none;stroke-width:0.215013;stroke-opacity:1" x="19.028978" y="42.88776" id="text6"><tspan sodipodi:role="line" id="tspan6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.72011px;font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans';fill:#555d5a;fill-opacity:1;stroke-width:0.215013" x="19.028978" y="42.88776">COM2</tspan></text>
+      </g>
+      <g id="g6-9" inkscape:label="COM1" transform="translate(10.612606,57.76702)">
+        <path id="path3880-2" style="stroke:#555d5a;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 18.095038,43.943943 v -1.685739 h 0.480758" gorn="0.2.0.0.0.0.0.0.0.0.902" stroke-width="0.263106" stroke="#0095da"/>
+        <path id="path3884-5" style="stroke:#555d5a;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="M 24.953932,43.943943 V 42.258204 H 24.473174" gorn="0.2.0.0.0.0.0.0.0.0.903" stroke-width="0.263106" stroke="#0095da"/>
+        <path id="path34885-7" d="M 19.119797,45.146916 H 18.926321 V 43.804195 H 18.493852 V 43.63455 h 1.057382 v 0.169645 h -0.431437 z" gorn="0.2.0.0.0.0.0.0.0.0.887.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <path id="path34882-4" d="m 20.052633,44.564518 -0.365221,-0.553432 h 0.214165 l 0.258657,0.424129 0.258652,-0.424129 h 0.214166 l -0.367289,0.553432 0.385914,0.582398 h -0.214166 l -0.277277,-0.451023 -0.27935,0.451023 h -0.214166 z" gorn="0.2.0.0.0.0.0.0.0.0.888.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <path id="path34879-9" d="m 22.474222,44.522107 v 0.624809 H 22.281783 V 43.63455 h 0.368326 q 0.275209,0 0.406606,0.10656 0.131396,0.106564 0.131396,0.322751 0,0.08995 -0.02585,0.157241 -0.02484,0.06723 -0.06723,0.115852 -0.04138,0.04762 -0.09521,0.07971 -0.05379,0.0321 -0.110702,0.05274 l 0.411777,0.677567 h -0.226583 l -0.363152,-0.624808 z m 0,-0.163442 h 0.16968 q 0.09314,0 0.158296,-0.0176 0.0652,-0.01856 0.106564,-0.05385 0.0424,-0.03626 0.06105,-0.08899 0.01968,-0.05386 0.01968,-0.125163 0,-0.07447 -0.02175,-0.12621 -0.02069,-0.05178 -0.06414,-0.08483 -0.0424,-0.03306 -0.108638,-0.04762 -0.06521,-0.01552 -0.155192,-0.01552 h -0.165547 z" gorn="0.2.0.0.0.0.0.0.0.0.889.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke:none;stroke-width:1.09196;stroke-opacity:1"/>
+        <path id="path34876-9" d="m 23.865605,44.564518 -0.365221,-0.553432 h 0.214166 l 0.258652,0.424129 0.258655,-0.424129 h 0.214167 l -0.36729,0.553432 0.385916,0.582398 h -0.214166 l -0.277282,-0.451023 -0.279347,0.451023 h -0.214166 z" gorn="0.2.0.0.0.0.0.0.0.0.890.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.72011px;font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans';writing-mode:lr-tb;direction:ltr;fill:#555d5a;fill-opacity:1;stroke:none;stroke-width:0.215013;stroke-opacity:1" x="19.028978" y="42.88776" id="text6-4"><tspan sodipodi:role="line" id="tspan6-5" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.72011px;font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans';fill:#555d5a;fill-opacity:1;stroke-width:0.215013" x="19.028978" y="42.88776">COM2</tspan></text>
+      </g>
+      <g id="g6-3" inkscape:label="COM1" transform="translate(26.645934,57.76702)">
+        <path id="path3880-5" style="stroke:#555d5a;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 18.095038,43.943943 v -1.685739 h 0.480758" gorn="0.2.0.0.0.0.0.0.0.0.902" stroke-width="0.263106" stroke="#0095da"/>
+        <path id="path3884-7" style="stroke:#555d5a;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="M 24.953932,43.943943 V 42.258204 H 24.473174" gorn="0.2.0.0.0.0.0.0.0.0.903" stroke-width="0.263106" stroke="#0095da"/>
+        <path id="path34885-0" d="M 19.119797,45.146916 H 18.926321 V 43.804195 H 18.493852 V 43.63455 h 1.057382 v 0.169645 h -0.431437 z" gorn="0.2.0.0.0.0.0.0.0.0.887.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <path id="path34882-8" d="m 20.052633,44.564518 -0.365221,-0.553432 h 0.214165 l 0.258657,0.424129 0.258652,-0.424129 h 0.214166 l -0.367289,0.553432 0.385914,0.582398 h -0.214166 l -0.277277,-0.451023 -0.27935,0.451023 h -0.214166 z" gorn="0.2.0.0.0.0.0.0.0.0.888.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <path id="path34879-1" d="m 22.474222,44.522107 v 0.624809 H 22.281783 V 43.63455 h 0.368326 q 0.275209,0 0.406606,0.10656 0.131396,0.106564 0.131396,0.322751 0,0.08995 -0.02585,0.157241 -0.02484,0.06723 -0.06723,0.115852 -0.04138,0.04762 -0.09521,0.07971 -0.05379,0.0321 -0.110702,0.05274 l 0.411777,0.677567 h -0.226583 l -0.363152,-0.624808 z m 0,-0.163442 h 0.16968 q 0.09314,0 0.158296,-0.0176 0.0652,-0.01856 0.106564,-0.05385 0.0424,-0.03626 0.06105,-0.08899 0.01968,-0.05386 0.01968,-0.125163 0,-0.07447 -0.02175,-0.12621 -0.02069,-0.05178 -0.06414,-0.08483 -0.0424,-0.03306 -0.108638,-0.04762 -0.06521,-0.01552 -0.155192,-0.01552 h -0.165547 z" gorn="0.2.0.0.0.0.0.0.0.0.889.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke:none;stroke-width:1.09196;stroke-opacity:1"/>
+        <path id="path34876-99" d="m 23.865605,44.564518 -0.365221,-0.553432 h 0.214166 l 0.258652,0.424129 0.258655,-0.424129 h 0.214167 l -0.36729,0.553432 0.385916,0.582398 h -0.214166 l -0.277282,-0.451023 -0.279347,0.451023 h -0.214166 z" gorn="0.2.0.0.0.0.0.0.0.0.890.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.72011px;font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans';writing-mode:lr-tb;direction:ltr;fill:#555d5a;fill-opacity:1;stroke:none;stroke-width:0.215013;stroke-opacity:1" x="19.028978" y="42.88776" id="text6-7"><tspan sodipodi:role="line" id="tspan6-8" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.72011px;font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans';fill:#555d5a;fill-opacity:1;stroke-width:0.215013" x="19.028978" y="42.88776">COM2</tspan></text>
+      </g>
+      <g id="g6-5" inkscape:label="COM1" transform="translate(37.432983,57.76702)">
+        <path id="path3880-3" style="stroke:#555d5a;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="m 18.095038,43.943943 v -1.685739 h 0.480758" gorn="0.2.0.0.0.0.0.0.0.0.902" stroke-width="0.263106" stroke="#0095da"/>
+        <path id="path3884-4" style="stroke:#555d5a;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke-opacity="1" d="M 24.953932,43.943943 V 42.258204 H 24.473174" gorn="0.2.0.0.0.0.0.0.0.0.903" stroke-width="0.263106" stroke="#0095da"/>
+        <path id="path34885-9" d="M 19.119797,45.146916 H 18.926321 V 43.804195 H 18.493852 V 43.63455 h 1.057382 v 0.169645 h -0.431437 z" gorn="0.2.0.0.0.0.0.0.0.0.887.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <path id="path34882-0" d="m 20.052633,44.564518 -0.365221,-0.553432 h 0.214165 l 0.258657,0.424129 0.258652,-0.424129 h 0.214166 l -0.367289,0.553432 0.385914,0.582398 h -0.214166 l -0.277277,-0.451023 -0.27935,0.451023 h -0.214166 z" gorn="0.2.0.0.0.0.0.0.0.0.888.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <path id="path34879-2" d="m 22.474222,44.522107 v 0.624809 H 22.281783 V 43.63455 h 0.368326 q 0.275209,0 0.406606,0.10656 0.131396,0.106564 0.131396,0.322751 0,0.08995 -0.02585,0.157241 -0.02484,0.06723 -0.06723,0.115852 -0.04138,0.04762 -0.09521,0.07971 -0.05379,0.0321 -0.110702,0.05274 l 0.411777,0.677567 h -0.226583 l -0.363152,-0.624808 z m 0,-0.163442 h 0.16968 q 0.09314,0 0.158296,-0.0176 0.0652,-0.01856 0.106564,-0.05385 0.0424,-0.03626 0.06105,-0.08899 0.01968,-0.05386 0.01968,-0.125163 0,-0.07447 -0.02175,-0.12621 -0.02069,-0.05178 -0.06414,-0.08483 -0.0424,-0.03306 -0.108638,-0.04762 -0.06521,-0.01552 -0.155192,-0.01552 h -0.165547 z" gorn="0.2.0.0.0.0.0.0.0.0.889.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke:none;stroke-width:1.09196;stroke-opacity:1"/>
+        <path id="path34876-0" d="m 23.865605,44.564518 -0.365221,-0.553432 h 0.214166 l 0.258652,0.424129 0.258655,-0.424129 h 0.214167 l -0.36729,0.553432 0.385916,0.582398 h -0.214166 l -0.277282,-0.451023 -0.279347,0.451023 h -0.214166 z" gorn="0.2.0.0.0.0.0.0.0.0.890.0.0.0.0.0.0.0.0.0" style="font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans, Normal';fill:#39768d;fill-opacity:1;stroke-width:1.09196"/>
+        <text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.72011px;font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans';writing-mode:lr-tb;direction:ltr;fill:#555d5a;fill-opacity:1;stroke:none;stroke-width:0.215013;stroke-opacity:1" x="19.028978" y="42.88776" id="text6-1"><tspan sodipodi:role="line" id="tspan6-9" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1.72011px;font-family:'Droid Sans';-inkscape-font-specification:'Droid Sans';fill:#555d5a;fill-opacity:1;stroke-width:0.215013" x="19.028978" y="42.88776">COM2</tspan></text>
+      </g>
+    </g>
+    <g fill="#747b79" id="g325" inkscape:label="peripheral_port">
+      <text x="221.5" y="8.3" font-family="Droid Sans" font-size="2.4" text-anchor="middle" fill="#777d7a" id="text292">Peripheral Port</text>
+      <rect x="218.1" y="10.1" width="8.6" height="45.5" rx=".8" fill="#17191a" stroke="#515656" stroke-width=".7" id="rect292"/>
+      <rect x="219.2" y="11.5" width="6.4" height="41.4" rx=".5" fill="#292c2d" stroke="#080a0b" stroke-width=".35" id="rect293"/>
+      <path d="M220.2 14h4.4v27.8h-4.4z" fill="#111314" id="path293"/>
+      <rect x="220.4" y="16" width=".75" height="1.3" id="rect294"/>
+      <rect x="221.6" y="16" width=".75" height="1.3" id="rect295"/>
+      <rect x="222.8" y="16" width=".75" height="1.3" id="rect296"/>
+      <rect x="224" y="16" width=".35" height="1.3" id="rect297"/>
+      <rect x="220.4" y="19" width=".75" height="1.3" id="rect298"/>
+      <rect x="221.6" y="19" width=".75" height="1.3" id="rect299"/>
+      <rect x="222.8" y="19" width=".75" height="1.3" id="rect300"/>
+      <rect x="224" y="19" width=".35" height="1.3" id="rect301"/>
+      <rect x="220.4" y="22" width=".75" height="1.3" id="rect302"/>
+      <rect x="221.6" y="22" width=".75" height="1.3" id="rect303"/>
+      <rect x="222.8" y="22" width=".75" height="1.3" id="rect304"/>
+      <rect x="224" y="22" width=".35" height="1.3" id="rect305"/>
+      <rect x="220.4" y="25" width=".75" height="1.3" id="rect306"/>
+      <rect x="221.6" y="25" width=".75" height="1.3" id="rect307"/>
+      <rect x="222.8" y="25" width=".75" height="1.3" id="rect308"/>
+      <rect x="224" y="25" width=".35" height="1.3" id="rect309"/>
+      <rect x="220.4" y="28" width=".75" height="1.3" id="rect310"/>
+      <rect x="221.6" y="28" width=".75" height="1.3" id="rect311"/>
+      <rect x="222.8" y="28" width=".75" height="1.3" id="rect312"/>
+      <rect x="224" y="28" width=".35" height="1.3" id="rect313"/>
+      <rect x="220.4" y="31" width=".75" height="1.3" id="rect314"/>
+      <rect x="221.6" y="31" width=".75" height="1.3" id="rect315"/>
+      <rect x="222.8" y="31" width=".75" height="1.3" id="rect316"/>
+      <rect x="224" y="31" width=".35" height="1.3" id="rect317"/>
+      <rect x="220.4" y="34" width=".75" height="1.3" id="rect318"/>
+      <rect x="221.6" y="34" width=".75" height="1.3" id="rect319"/>
+      <rect x="222.8" y="34" width=".75" height="1.3" id="rect320"/>
+      <rect x="224" y="34" width=".35" height="1.3" id="rect321"/>
+      <rect x="220.4" y="37" width=".75" height="1.3" id="rect322"/>
+      <rect x="221.6" y="37" width=".75" height="1.3" id="rect323"/>
+      <rect x="222.8" y="37" width=".75" height="1.3" id="rect324"/>
+      <rect x="224" y="37" width=".35" height="1.3" id="rect325"/>
+    </g>
+    <g id="g3" inkscape:label="screen_CR3000">
+      <rect x="158.5" y="67.3" width="57.4" height="28.4" rx="1.3" fill="#818780" stroke="#969b94" stroke-width=".75" id="rect327"/>
+      <rect x="160" y="68.5" width="54.4" height="25.8" rx=".9" fill="#68796c" stroke="#a2a79c" stroke-width=".45" id="rect328"/>
+      <path d="M160.7 69.2h53v23.8h-53z" fill="#778578" opacity=".34" id="path328"/>
+      <text x="158.44363" y="101.38194" font-family="'Droid Sans'" font-size="6.1px" font-weight="bold" fill="#4d5351" id="text328">CR3000</text>
+      <path d="m 158.44364,103.18195 h 27.5" stroke="#646a68" stroke-width="0.6" id="path329"/>
+      <text x="171.60629" y="106.80451" font-family="'Droid Sans'" font-size="3.77361px" text-anchor="middle" fill="#626866" id="text329" style="stroke-width:1.23726">Micrologger</text>
+    </g>
+    <g fill="#39768d" font-family="Droid Sans" font-size="2" text-anchor="middle" id="g341" inkscape:label="keyboard_text_blue">
+      <text x="189.8175" y="113.18906" id="text330">A B C</text>
+      <text x="204.7175" y="113.18906" id="text331">D E F</text>
+      <text x="174.63986" y="124.63545" id="text333">G H I</text>
+      <text x="189.53986" y="124.63545" id="text334">J K L</text>
+      <text x="204.43985" y="124.63545" id="text335">M N O</text>
+      <text x="174.67751" y="135.68925" id="text336">P R S</text>
+      <text x="189.5775" y="135.68925" id="text337">T U V</text>
+      <text x="204.47749" y="135.68925" id="text338">W X Y</text>
+    </g>
+    <g id="g356" inkscape:label="keyboard_buttons">
+      <use xlink:href="#key" x="168.8" y="114" id="use341"/>
+      <use xlink:href="#key" x="183.7" y="114" id="use342"/>
+      <use xlink:href="#key" x="198.6" y="114" id="use343"/>
+      <use xlink:href="#key" x="213.5" y="114" id="use344"/>
+      <use xlink:href="#key" x="168.8" y="125" id="use345"/>
+      <use xlink:href="#key" x="183.7" y="125" id="use346"/>
+      <use xlink:href="#key" x="198.6" y="125" id="use347"/>
+      <use xlink:href="#key" x="213.5" y="125" id="use348"/>
+      <use xlink:href="#key" x="168.8" y="136" id="use349"/>
+      <use xlink:href="#key" x="183.7" y="136" id="use350"/>
+      <use xlink:href="#key" x="198.6" y="136" id="use351"/>
+      <use xlink:href="#key" x="213.5" y="136" id="use352"/>
+      <use xlink:href="#key" x="168.8" y="147" id="use353"/>
+      <use xlink:href="#key" x="183.7" y="147" id="use354"/>
+      <use xlink:href="#key" x="198.6" y="147" id="use355"/>
+      <use xlink:href="#key" x="213.5" y="147" id="use356"/>
+    </g>
+    <g font-family="Droid Sans" font-size="2.15" font-weight="bold" text-anchor="middle" fill="#e1e4df" id="g371" inkscape:label="keyboard_text_white">
+      <text x="174.55" y="117.97278" id="text356">Home<tspan x="174.55" dy="2.2" id="tspan356">1</tspan></text>
+      <text x="189.45" y="119.03461" id="text357">2</text>
+      <text x="204.35001" y="118.19822" id="text358">Pg Up<tspan x="204.35001" dy="2.2" id="tspan357">3</tspan></text>
+      <text x="219.25" y="118.14911" id="text359">Num<tspan x="219.25" dy="2.0999999" id="tspan358">Lock</tspan></text>
+      <text x="174.43729" y="129.92189" id="text360">4</text>
+      <text x="189.45" y="129.19823" id="text361">Graph<tspan x="189.45" dy="2.2" id="tspan360">5</tspan></text>
+      <text x="204.46272" y="129.92189" id="text362">6</text>
+      <text x="219.25" y="130.03461" fill="#09a9cd" id="text363">Shift</text>
+      <text x="174.55" y="140.08551" id="text364">End<tspan x="174.55" dy="2.2" id="tspan363">7</tspan></text>
+      <text x="189.45" y="141.26006" id="text365">8</text>
+      <text x="204.35001" y="140.31094" id="text366">Pg Dn<tspan x="204.35001" dy="2.2" id="tspan365">9</tspan></text>
+      <text x="219.25" y="141.1" id="text367">BkSpc</text>
+      <text x="174.32455" y="151.13283" id="text368">Del<tspan x="174.32455" dy="2" id="tspan367">.</tspan></text>
+      <text x="189.45" y="150.86006" id="text369">Ins<tspan x="189.45" dy="2.0999999" id="tspan368">0</tspan></text>
+      <text x="204.35001" y="152.26006" id="text370">Esc</text>
+      <text x="219.25" y="152.01094" id="text371">Enter</text>
+    </g>
+    <g font-family="Droid Sans" fill="#555d5a" font-size="2.3" id="g380" inkscape:label="bottom_connectors_text">
+      <text x="13.040224" y="139.7074" id="text372">GROUND</text>
+      <text x="12.81478" y="142.06923" id="text373">LUG</text>
+      <text x="32.791393" y="136.21477" id="text374">Power In</text>
+      <text x="32.791393" y="138.81477" fill="#bb4b48" id="text375">CAUTION</text>
+      <text x="66.823669" y="146.69112" id="text376">CS I/O</text>
+      <text x="95.334892" y="146.69112" id="text377">RS-232 (Isolated)</text>
+      <text x="132" y="161.3" id="text379">Made in USA</text>
+      <text x="147" y="161.3" font-size="4.2" font-weight="bold" id="text380">CE</text>
+    </g>
+    <g id="g2" inkscape:label="ground_lug">
+      <circle cx="16.6" cy="147.4" r="4.5" fill="#b69d61" stroke="#786b47" stroke-width=".6" id="circle380"/>
+      <circle cx="16.6" cy="147.4" r="3.2" fill="url(#metal)" stroke="#f1dfab" stroke-width=".35" id="circle381"/>
+      <path d="M13.8 147.4h5.6" stroke="#806f47" stroke-width=".45" id="path381"/>
+    </g>
+    <g id="g4" inkscape:label="power_in">
+      <rect x="32" y="139.8" width="11.2" height="18" rx="1.2" fill="url(#green)" stroke="#427d42" stroke-width=".55" id="rect381"/>
+      <rect x="34" y="147.2" width="2.5" height="4.3" fill="#16542f" id="rect384" style="fill:#f1dfab;fill-opacity:1"/>
+      <rect x="39" y="147.2" width="2.3" height="4.3" fill="#16542f" id="rect385" style="fill:#f1dfab;fill-opacity:1"/>
+      <rect x="33.2" y="141" width="4.3" height="5.9" rx=".5" fill="#9cd17b" id="rect382"/>
+      <rect x="38.1" y="141" width="4" height="5.9" rx=".5" fill="#9cd17b" id="rect383"/>
+      <text x="34.676334" y="144.24529" font-family="'Droid Sans'" font-size="1.9px" fill="#334f35" id="text385">G</text>
+      <text x="37.9855" y="144.358" font-family="'Droid Sans'" font-size="1.9px" fill="#334f35" id="text386">12V</text>
+      <text x="33.88728" y="160.42189" font-family="'Droid Sans'" font-size="2px" fill="#4b5550" id="text387">G</text>
+      <text x="38.098221" y="160.42189" font-family="'Droid Sans'" font-size="2px" fill="#9a514d" id="text388">12V</text>
+    </g>
+    <use xlink:href="#port" x="70" y="154.2" id="use388" transform="translate(0.39999962)"/>
+    <use xlink:href="#port" x="105" y="154.2" id="use389"/>
+    <g stroke="#282b2a" stroke-width=".22" id="g401" inkscape:label="barcode">
+      <rect x="132" y="145.7" width="21" height="7.2" rx="1.4" fill="#ecebe4" stroke="#747773" stroke-width=".45" id="rect400"/>
+      <rect x="134" y="147" width="17" height="2.7" fill="#fff" opacity=".9" id="rect401"/>
+      <path d="M135 147.1v2.4M136 147.1v2.4M137 147.1v2.4M138.5 147.1v2.4M140 147.1v2.4M141 147.1v2.4M142.2 147.1v2.4M144 147.1v2.4M145 147.1v2.4M146.2 147.1v2.4M148 147.1v2.4" id="path401"/>
+    </g>
+    <g id="g1" inkscape:label="chassis_screws">
+      <circle cx="57.3" cy="153.7" r="1.2" fill="url(#metal)" stroke="#807966" stroke-width=".35" id="circle389"/>
+      <circle cx="83.5" cy="153.7" r="1.2" fill="url(#metal)" stroke="#807966" stroke-width=".35" id="circle390"/>
+      <circle cx="91.1" cy="153.7" r="1.2" fill="url(#metal)" stroke="#807966" stroke-width=".35" id="circle391"/>
+      <circle cx="117.5" cy="153.7" r="1.2" fill="url(#metal)" stroke="#807966" stroke-width=".35" id="circle392"/>
+      <g fill="#b7a577" stroke="#756a4d" stroke-width=".55" id="g398">
+        <circle cx="233.5" cy="82.8" r="6" id="circle397"/>
+        <circle cx="8.2" cy="82.8" r="5.6" id="circle398"/>
+      </g>
+      <g fill="#f3e8c8" opacity="0.8" id="g400" style="display:inline">
+        <ellipse cx="233" cy="81.5" rx="4.3000002" ry="2" id="ellipse399"/>
+        <ellipse cx="8" cy="81.5" rx="4" ry="2" id="ellipse400"/>
+      </g>
+      <g id="g403">
+        <circle cx="8.2" cy="82.8" r="5.1" fill="none" stroke="#777b78" stroke-width=".4" id="circle401"/>
+        <path d="M4.5 82.4h7.4" stroke="#5b594f" stroke-width=".6" id="path402"/>
+        <circle cx="233.5" cy="82.8" r="5.3" fill="none" stroke="#777b78" stroke-width=".4" id="circle402"/>
+        <path d="M229.8 82.4h7.4" stroke="#5b594f" stroke-width=".65" id="path403"/>
+      </g>
+    </g>
+  </g>
+  <g id="connectors" fill="#000" fill-opacity=".01" stroke="#000" stroke-opacity=".01" inkscape:label="layer2">
+    <g id="g75-7" inkscape:label="connectors_terminal1">
+      <use xlink:href="#slot" x="18.799999" y="22.5" id="connector0pin" inkscape:label="connector0pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" id="connector0terminal" fill="none" stroke="none" inkscape:label="connector0terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector1pin" transform="translate(5.3500002)" inkscape:label="connector1pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(5.3500002)" id="connector1terminal" fill="none" stroke="none" inkscape:label="connector1terminal"/><use xlink:href="#slot" x="27" y="22.5" id="connector2pin" transform="translate(2.4999996)" inkscape:label="connector2pin"/>
+      <rect x="27" y="22.5" width="0" height="0" transform="translate(2.4999996)" id="connector2terminal" fill="none" stroke="none" inkscape:label="connector2terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector3pin" transform="translate(16.050001)" inkscape:label="connector3pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(16.050001)" id="connector3terminal" fill="none" stroke="none" inkscape:label="connector3terminal"/><use xlink:href="#slot" x="35.25" y="22.5" id="connector4pin" transform="translate(4.95)" inkscape:label="connector4pin"/>
+      <rect x="35.25" y="22.5" width="0" height="0" transform="translate(4.95)" id="connector4terminal" fill="none" stroke="none" inkscape:label="connector4terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector5pin" transform="translate(26.750001)" inkscape:label="connector5pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(26.750001)" id="connector5terminal" fill="none" stroke="none" inkscape:label="connector5terminal"/><use xlink:href="#slot" x="43.5" y="22.5" id="connector6pin" transform="translate(7.4000004)" inkscape:label="connector6pin"/>
+      <rect x="43.5" y="22.5" width="0" height="0" transform="translate(7.4000004)" id="connector6terminal" fill="none" stroke="none" inkscape:label="connector6terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector7pin" transform="translate(37.450001)" inkscape:label="connector7pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(37.450001)" id="connector7terminal" fill="none" stroke="none" inkscape:label="connector7terminal"/><use xlink:href="#slot" x="51.700001" y="22.5" id="connector8pin" transform="translate(9.9)" inkscape:label="connector8pin"/>
+      <rect x="51.700001" y="22.5" width="0" height="0" transform="translate(9.9)" id="connector8terminal" fill="none" stroke="none" inkscape:label="connector8terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector9pin" transform="translate(48.150002)" inkscape:label="connector9pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(48.150002)" id="connector9terminal" fill="none" stroke="none" inkscape:label="connector9terminal"/><use xlink:href="#slot" x="60" y="22.5" id="connector10pin" transform="translate(12.300001)" inkscape:label="connector10pin"/>
+      <rect x="60" y="22.5" width="0" height="0" transform="translate(12.300001)" id="connector10terminal" fill="none" stroke="none" inkscape:label="connector10terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector11pin" transform="translate(58.850002)" inkscape:label="connector11pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(58.850002)" id="connector11terminal" fill="none" stroke="none" inkscape:label="connector11terminal"/><use xlink:href="#slot" x="68.150002" y="22.5" id="connector12pin" transform="translate(14.85)" inkscape:label="connector12pin"/>
+      <rect x="68.150002" y="22.5" width="0" height="0" transform="translate(14.85)" id="connector12terminal" fill="none" stroke="none" inkscape:label="connector12terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector13pin" transform="translate(69.550002)" inkscape:label="connector13pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(69.550002)" id="connector13terminal" fill="none" stroke="none" inkscape:label="connector13terminal"/><use xlink:href="#slot" x="76.449997" y="22.5" id="connector14pin" transform="translate(17.250005)" inkscape:label="connector14pin"/>
+      <rect x="76.449997" y="22.5" width="0" height="0" transform="translate(17.250005)" id="connector14terminal" fill="none" stroke="none" inkscape:label="connector14terminal"/><use xlink:href="#slot" x="84.599998" y="22.5" id="connector15pin" transform="translate(14.450004)" inkscape:label="connector15pin"/>
+      <rect x="84.599998" y="22.5" width="0" height="0" transform="translate(14.450004)" id="connector15terminal" fill="none" stroke="none" inkscape:label="connector15terminal"/><use xlink:href="#slot" x="92.900002" y="22.5" id="connector16pin" transform="translate(11.500001)" inkscape:label="connector16pin"/>
+      <rect x="92.900002" y="22.5" width="0" height="0" transform="translate(11.500001)" id="connector16terminal" fill="none" stroke="none" inkscape:label="connector16terminal"/><use xlink:href="#slot" x="101.1" y="22.5" id="connector17pin" transform="translate(8.650004)" inkscape:label="connector17pin"/>
+      <rect x="101.1" y="22.5" width="0" height="0" transform="translate(8.650004)" id="connector17terminal" fill="none" stroke="none" inkscape:label="connector17terminal"/><use xlink:href="#slot" x="109.35" y="22.5" id="connector18pin" transform="translate(5.7500042)" inkscape:label="connector18pin"/>
+      <rect x="109.35" y="22.5" width="0" height="0" transform="translate(5.7500042)" id="connector18terminal" fill="none" stroke="none" inkscape:label="connector18terminal"/><use xlink:href="#slot" x="117.55" y="22.5" id="connector19pin" transform="translate(2.8999998)" inkscape:label="connector19pin"/>
+      <rect x="117.55" y="22.5" width="0" height="0" transform="translate(2.8999998)" id="connector19terminal" fill="none" stroke="none" inkscape:label="connector19terminal"/><use xlink:href="#slot" x="125.8" y="22.5" id="connector20pin" inkscape:label="connector20pin"/>
+    <rect x="125.8" y="22.5" width="0" height="0" id="connector20terminal" fill="none" stroke="none" inkscape:label="connector20terminal"/></g>
+    <g id="g75-7-76" inkscape:label="connectors_terminal2" transform="translate(0,27.799999)">
+      <use xlink:href="#slot" x="18.799999" y="22.5" id="connector21pin" inkscape:label="connector21pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" id="connector21terminal" fill="none" stroke="none" inkscape:label="connector21terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector22pin" transform="translate(5.3500002)" inkscape:label="connector22pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(5.3500002)" id="connector22terminal" fill="none" stroke="none" inkscape:label="connector22terminal"/><use xlink:href="#slot" x="27" y="22.5" id="connector23pin" transform="translate(2.4999996)" inkscape:label="connector23pin"/>
+      <rect x="27" y="22.5" width="0" height="0" transform="translate(2.4999996)" id="connector23terminal" fill="none" stroke="none" inkscape:label="connector23terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector24pin" transform="translate(16.050001)" inkscape:label="connector24pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(16.050001)" id="connector24terminal" fill="none" stroke="none" inkscape:label="connector24terminal"/><use xlink:href="#slot" x="35.25" y="22.5" id="connector25pin" transform="translate(4.95)" inkscape:label="connector25pin"/>
+      <rect x="35.25" y="22.5" width="0" height="0" transform="translate(4.95)" id="connector25terminal" fill="none" stroke="none" inkscape:label="connector25terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector26pin" transform="translate(26.750001)" inkscape:label="connector26pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(26.750001)" id="connector26terminal" fill="none" stroke="none" inkscape:label="connector26terminal"/><use xlink:href="#slot" x="43.5" y="22.5" id="connector27pin" transform="translate(7.4000004)" inkscape:label="connector27pin"/>
+      <rect x="43.5" y="22.5" width="0" height="0" transform="translate(7.4000004)" id="connector27terminal" fill="none" stroke="none" inkscape:label="connector27terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector28pin" transform="translate(37.450001)" inkscape:label="connector28pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(37.450001)" id="connector28terminal" fill="none" stroke="none" inkscape:label="connector28terminal"/><use xlink:href="#slot" x="51.700001" y="22.5" id="connector29pin" transform="translate(9.9)" inkscape:label="connector29pin"/>
+      <rect x="51.700001" y="22.5" width="0" height="0" transform="translate(9.9)" id="connector29terminal" fill="none" stroke="none" inkscape:label="connector29terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector30pin" transform="translate(48.150002)" inkscape:label="connector30pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(48.150002)" id="connector30terminal" fill="none" stroke="none" inkscape:label="connector30terminal"/><use xlink:href="#slot" x="60" y="22.5" id="connector31pin" transform="translate(12.300001)" inkscape:label="connector31pin"/>
+      <rect x="60" y="22.5" width="0" height="0" transform="translate(12.300001)" id="connector31terminal" fill="none" stroke="none" inkscape:label="connector31terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector32pin" transform="translate(58.850002)" inkscape:label="connector32pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(58.850002)" id="connector32terminal" fill="none" stroke="none" inkscape:label="connector32terminal"/><use xlink:href="#slot" x="68.150002" y="22.5" id="connector33pin" transform="translate(14.85)" inkscape:label="connector33pin"/>
+      <rect x="68.150002" y="22.5" width="0" height="0" transform="translate(14.85)" id="connector33terminal" fill="none" stroke="none" inkscape:label="connector33terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector34pin" transform="translate(69.550002)" inkscape:label="connector34pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(69.550002)" id="connector34terminal" fill="none" stroke="none" inkscape:label="connector34terminal"/><use xlink:href="#slot" x="76.449997" y="22.5" id="connector35pin" transform="translate(17.250005)" inkscape:label="connector35pin"/>
+      <rect x="76.449997" y="22.5" width="0" height="0" transform="translate(17.250005)" id="connector35terminal" fill="none" stroke="none" inkscape:label="connector35terminal"/><use xlink:href="#slot" x="84.599998" y="22.5" id="connector36pin" transform="translate(14.450004)" inkscape:label="connector36pin"/>
+      <rect x="84.599998" y="22.5" width="0" height="0" transform="translate(14.450004)" id="connector36terminal" fill="none" stroke="none" inkscape:label="connector36terminal"/><use xlink:href="#slot" x="92.900002" y="22.5" id="connector37pin" transform="translate(11.500001)" inkscape:label="connector37pin"/>
+      <rect x="92.900002" y="22.5" width="0" height="0" transform="translate(11.500001)" id="connector37terminal" fill="none" stroke="none" inkscape:label="connector37terminal"/><use xlink:href="#slot" x="101.1" y="22.5" id="connector38pin" transform="translate(8.650004)" inkscape:label="connector38pin"/>
+      <rect x="101.1" y="22.5" width="0" height="0" transform="translate(8.650004)" id="connector38terminal" fill="none" stroke="none" inkscape:label="connector38terminal"/><use xlink:href="#slot" x="109.35" y="22.5" id="connector39pin" transform="translate(5.7500042)" inkscape:label="connector39pin"/>
+      <rect x="109.35" y="22.5" width="0" height="0" transform="translate(5.7500042)" id="connector39terminal" fill="none" stroke="none" inkscape:label="connector39terminal"/><use xlink:href="#slot" x="117.55" y="22.5" id="connector40pin" transform="translate(2.8999998)" inkscape:label="connector40pin"/>
+      <rect x="117.55" y="22.5" width="0" height="0" transform="translate(2.8999998)" id="connector40terminal" fill="none" stroke="none" inkscape:label="connector40terminal"/><use xlink:href="#slot" x="125.8" y="22.5" id="connector41pin" inkscape:label="connector41pin"/>
+    <rect x="125.8" y="22.5" width="0" height="0" id="connector41terminal" fill="none" stroke="none" inkscape:label="connector41terminal"/></g>
+    <g id="g75-7-7" inkscape:label="connectors_terminal3" transform="translate(0,58)">
+      <use xlink:href="#slot" x="18.799999" y="22.5" id="connector42pin" inkscape:label="connector42pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" id="connector42terminal" fill="none" stroke="none" inkscape:label="connector42terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector43pin" transform="translate(5.3500002)" inkscape:label="connector43pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(5.3500002)" id="connector43terminal" fill="none" stroke="none" inkscape:label="connector43terminal"/><use xlink:href="#slot" x="27" y="22.5" id="connector44pin" transform="translate(2.4999996)" inkscape:label="connector44pin"/>
+      <rect x="27" y="22.5" width="0" height="0" transform="translate(2.4999996)" id="connector44terminal" fill="none" stroke="none" inkscape:label="connector44terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector45pin" transform="translate(16.050001)" inkscape:label="connector45pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(16.050001)" id="connector45terminal" fill="none" stroke="none" inkscape:label="connector45terminal"/><use xlink:href="#slot" x="35.25" y="22.5" id="connector46pin" transform="translate(4.95)" inkscape:label="connector46pin"/>
+      <rect x="35.25" y="22.5" width="0" height="0" transform="translate(4.95)" id="connector46terminal" fill="none" stroke="none" inkscape:label="connector46terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector47pin" transform="translate(26.750001)" inkscape:label="connector47pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(26.750001)" id="connector47terminal" fill="none" stroke="none" inkscape:label="connector47terminal"/><use xlink:href="#slot" x="43.5" y="22.5" id="connector48pin" transform="translate(7.4000004)" inkscape:label="connector48pin"/>
+      <rect x="43.5" y="22.5" width="0" height="0" transform="translate(7.4000004)" id="connector48terminal" fill="none" stroke="none" inkscape:label="connector48terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector49pin" transform="translate(37.450001)" inkscape:label="connector49pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(37.450001)" id="connector49terminal" fill="none" stroke="none" inkscape:label="connector49terminal"/><use xlink:href="#slot" x="51.700001" y="22.5" id="connector50pin" transform="translate(9.9)" inkscape:label="connector50pin"/>
+      <rect x="51.700001" y="22.5" width="0" height="0" transform="translate(9.9)" id="connector50terminal" fill="none" stroke="none" inkscape:label="connector50terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector51pin" transform="translate(48.150002)" inkscape:label="connector51pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(48.150002)" id="connector51terminal" fill="none" stroke="none" inkscape:label="connector51terminal"/><use xlink:href="#slot" x="60" y="22.5" id="connector52pin" transform="translate(12.300001)" inkscape:label="connector52pin"/>
+      <rect x="60" y="22.5" width="0" height="0" transform="translate(12.300001)" id="connector52terminal" fill="none" stroke="none" inkscape:label="connector52terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector53pin" transform="translate(58.850002)" inkscape:label="connector53pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(58.850002)" id="connector53terminal" fill="none" stroke="none" inkscape:label="connector53terminal"/><use xlink:href="#slot" x="68.150002" y="22.5" id="connector54pin" transform="translate(14.85)" inkscape:label="connector54pin"/>
+      <rect x="68.150002" y="22.5" width="0" height="0" transform="translate(14.85)" id="connector54terminal" fill="none" stroke="none" inkscape:label="connector54terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector55pin" transform="translate(69.550002)" inkscape:label="connector55pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(69.550002)" id="connector55terminal" fill="none" stroke="none" inkscape:label="connector55terminal"/><use xlink:href="#slot" x="76.449997" y="22.5" id="connector56pin" transform="translate(17.250005)" inkscape:label="connector56pin"/>
+      <rect x="76.449997" y="22.5" width="0" height="0" transform="translate(17.250005)" id="connector56terminal" fill="none" stroke="none" inkscape:label="connector56terminal"/><use xlink:href="#slot" x="84.599998" y="22.5" id="connector57pin" transform="translate(14.450004)" inkscape:label="connector57pin"/>
+      <rect x="84.599998" y="22.5" width="0" height="0" transform="translate(14.450004)" id="connector57terminal" fill="none" stroke="none" inkscape:label="connector57terminal"/><use xlink:href="#slot" x="92.900002" y="22.5" id="connector58pin" transform="translate(11.500001)" inkscape:label="connector58pin"/>
+      <rect x="92.900002" y="22.5" width="0" height="0" transform="translate(11.500001)" id="connector58terminal" fill="none" stroke="none" inkscape:label="connector58terminal"/><use xlink:href="#slot" x="101.1" y="22.5" id="connector59pin" transform="translate(8.650004)" inkscape:label="connector59pin"/>
+      <rect x="101.1" y="22.5" width="0" height="0" transform="translate(8.650004)" id="connector59terminal" fill="none" stroke="none" inkscape:label="connector59terminal"/><use xlink:href="#slot" x="109.35" y="22.5" id="connector60pin" transform="translate(5.7500042)" inkscape:label="connector60pin"/>
+      <rect x="109.35" y="22.5" width="0" height="0" transform="translate(5.7500042)" id="connector60terminal" fill="none" stroke="none" inkscape:label="connector60terminal"/><use xlink:href="#slot" x="117.55" y="22.5" id="connector61pin" transform="translate(2.8999998)" inkscape:label="connector61pin"/>
+      <rect x="117.55" y="22.5" width="0" height="0" transform="translate(2.8999998)" id="connector61terminal" fill="none" stroke="none" inkscape:label="connector61terminal"/><use xlink:href="#slot" x="125.8" y="22.5" id="connector62pin" inkscape:label="connector62pin"/>
+    <rect x="125.8" y="22.5" width="0" height="0" id="connector62terminal" fill="none" stroke="none" inkscape:label="connector62terminal"/></g>
+    <g id="g75-7-5" inkscape:label="connectors_terminal4" transform="translate(0,84)">
+      <use xlink:href="#slot" x="18.799999" y="22.5" id="connector63pin" inkscape:label="connector63pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" id="connector63terminal" fill="none" stroke="none" inkscape:label="connector63terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector64pin" transform="translate(5.3500002)" inkscape:label="connector64pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(5.3500002)" id="connector64terminal" fill="none" stroke="none" inkscape:label="connector64terminal"/><use xlink:href="#slot" x="27" y="22.5" id="connector65pin" transform="translate(2.4999996)" inkscape:label="connector65pin"/>
+      <rect x="27" y="22.5" width="0" height="0" transform="translate(2.4999996)" id="connector65terminal" fill="none" stroke="none" inkscape:label="connector65terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector66pin" transform="translate(16.050001)" inkscape:label="connector66pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(16.050001)" id="connector66terminal" fill="none" stroke="none" inkscape:label="connector66terminal"/><use xlink:href="#slot" x="35.25" y="22.5" id="connector67pin" transform="translate(4.95)" inkscape:label="connector67pin"/>
+      <rect x="35.25" y="22.5" width="0" height="0" transform="translate(4.95)" id="connector67terminal" fill="none" stroke="none" inkscape:label="connector67terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector68pin" transform="translate(26.750001)" inkscape:label="connector68pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(26.750001)" id="connector68terminal" fill="none" stroke="none" inkscape:label="connector68terminal"/><use xlink:href="#slot" x="43.5" y="22.5" id="connector69pin" transform="translate(7.4000004)" inkscape:label="connector69pin"/>
+      <rect x="43.5" y="22.5" width="0" height="0" transform="translate(7.4000004)" id="connector69terminal" fill="none" stroke="none" inkscape:label="connector69terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector70pin" transform="translate(37.450001)" inkscape:label="connector70pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(37.450001)" id="connector70terminal" fill="none" stroke="none" inkscape:label="connector70terminal"/><use xlink:href="#slot" x="51.700001" y="22.5" id="connector71pin" transform="translate(9.9)" inkscape:label="connector71pin"/>
+      <rect x="51.700001" y="22.5" width="0" height="0" transform="translate(9.9)" id="connector71terminal" fill="none" stroke="none" inkscape:label="connector71terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector72pin" transform="translate(48.150002)" inkscape:label="connector72pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(48.150002)" id="connector72terminal" fill="none" stroke="none" inkscape:label="connector72terminal"/><use xlink:href="#slot" x="60" y="22.5" id="connector73pin" transform="translate(12.300001)" inkscape:label="connector73pin"/>
+      <rect x="60" y="22.5" width="0" height="0" transform="translate(12.300001)" id="connector73terminal" fill="none" stroke="none" inkscape:label="connector73terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector74pin" transform="translate(58.850002)" inkscape:label="connector74pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(58.850002)" id="connector74terminal" fill="none" stroke="none" inkscape:label="connector74terminal"/><use xlink:href="#slot" x="68.150002" y="22.5" id="connector75pin" transform="translate(14.85)" inkscape:label="connector75pin"/>
+      <rect x="68.150002" y="22.5" width="0" height="0" transform="translate(14.85)" id="connector75terminal" fill="none" stroke="none" inkscape:label="connector75terminal"/><use xlink:href="#slot" x="18.799999" y="22.5" id="connector76pin" transform="translate(69.550002)" inkscape:label="connector76pin"/>
+      <rect x="18.799999" y="22.5" width="0" height="0" transform="translate(69.550002)" id="connector76terminal" fill="none" stroke="none" inkscape:label="connector76terminal"/><use xlink:href="#slot" x="76.449997" y="22.5" id="connector77pin" transform="translate(17.250005)" inkscape:label="connector77pin"/>
+      <rect x="76.449997" y="22.5" width="0" height="0" transform="translate(17.250005)" id="connector77terminal" fill="none" stroke="none" inkscape:label="connector77terminal"/><use xlink:href="#slot" x="84.599998" y="22.5" id="connector78pin" transform="translate(14.450004)" inkscape:label="connector78pin"/>
+      <rect x="84.599998" y="22.5" width="0" height="0" transform="translate(14.450004)" id="connector78terminal" fill="none" stroke="none" inkscape:label="connector78terminal"/><use xlink:href="#slot" x="92.900002" y="22.5" id="connector79pin" transform="translate(11.500001)" inkscape:label="connector79pin"/>
+      <rect x="92.900002" y="22.5" width="0" height="0" transform="translate(11.500001)" id="connector79terminal" fill="none" stroke="none" inkscape:label="connector79terminal"/><use xlink:href="#slot" x="101.1" y="22.5" id="connector80pin" transform="translate(8.650004)" inkscape:label="connector80pin"/>
+      <rect x="101.1" y="22.5" width="0" height="0" transform="translate(8.650004)" id="connector80terminal" fill="none" stroke="none" inkscape:label="connector80terminal"/><use xlink:href="#slot" x="109.35" y="22.5" id="connector81pin" transform="translate(5.7500042)" inkscape:label="connector81pin"/>
+      <rect x="109.35" y="22.5" width="0" height="0" transform="translate(5.7500042)" id="connector81terminal" fill="none" stroke="none" inkscape:label="connector81terminal"/><use xlink:href="#slot" x="117.55" y="22.5" id="connector82pin" transform="translate(2.8999998)" inkscape:label="connector82pin"/>
+      <rect x="117.55" y="22.5" width="0" height="0" transform="translate(2.8999998)" id="connector82terminal" fill="none" stroke="none" inkscape:label="connector82terminal"/><use xlink:href="#slot" x="125.8" y="22.5" id="connector83pin" inkscape:label="connector83pin"/>
+    <rect x="125.8" y="22.5" width="0" height="0" id="connector83terminal" fill="none" stroke="none" inkscape:label="connector83terminal"/></g>
+    <g id="g36" inkscape:label="ground_lug">
+      <circle cx="16.6" cy="147.4" r="3.2" fill="url(#metal)" stroke="#f1dfab" stroke-width=".35" id="connector84pin" inkscape:label="connector84pin"/>
+    <rect x="16.6" y="147.4" width="0" height="0" id="connector84terminal" fill="none" stroke="none" inkscape:label="connector84terminal"/></g>
+    <g id="g34" inkscape:label="power">
+      <rect x="34" y="147.2" width="2.5" height="4.3" fill="#16542f" id="connector85pin" style="fill:#f1dfab;fill-opacity:1" inkscape:label="connector85pin"/>
+      <rect x="35.25" y="149.35" width="0" height="0" id="connector85terminal" fill="none" stroke="none" inkscape:label="connector85terminal"/><rect x="39" y="147.2" width="2.3" height="4.3" fill="#16542f" id="connector86pin" style="fill:#f1dfab;fill-opacity:1" inkscape:label="connector86pin"/>
+    <rect x="40.15" y="149.35" width="0" height="0" id="connector86terminal" fill="none" stroke="none" inkscape:label="connector86terminal"/></g>
+  </g>
+</svg>
